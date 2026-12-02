@@ -22,7 +22,7 @@
   header { border-top: 4px solid var(--accent); padding-top: 22px; margin-bottom: 30px; }
   .context { color: var(--accent); font-weight: 720; font-size: .87rem; margin: 0 0 5px; }
   h1 { font: 600 clamp(2.1rem, 5vw, 3.65rem)/1.07 Georgia, serif; margin: 0 0 12px; }
-  header p:last-child { color: var(--muted); margin: 0; }
+  header .intro { color: var(--muted); margin: 0; }
   h2 { font-size: clamp(1.18rem, 3vw, 1.42rem); line-height: 1.28; margin: 0; }
   h3 { font-size: .78rem; line-height: 1.3; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 7px; color: var(--muted); }
   p { margin: 0; }
@@ -70,6 +70,36 @@
     button { display: none; }
     .cover { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   }
+
+  .view-switch { margin-top: 12px; }
+  .review-button { background: #f0f1f3; color: #242a30; border: 1px solid #c9cdd2; font-size: .9rem; }
+  .review-button:hover { background: #e4e6e9; }
+  .review-button:disabled { cursor: default; opacity: .48; }
+  .study-controls { display: grid; grid-template-columns: 1fr auto 1fr; grid-template-areas: "status status status" "previous reveal next"; align-items: center; gap: 9px; max-width: 720px; margin: 0 auto; }
+  #study-position { grid-area: status; text-align: center; font-size: .87rem; color: var(--muted); }
+  #study-previous { grid-area: previous; justify-self: start; }
+  #study-next { grid-area: next; justify-self: end; }
+  #study-reveal { grid-area: reveal; min-width: 10.5rem; }
+  html:has(main[data-study]) { background: #f2f3f5; }
+  main[data-study] header { border-top: 0; border-bottom: 1px solid #d5d9de; padding: 0 0 15px; margin-bottom: 16px; }
+  main[data-study] h1 { font: 660 1.25rem/1.25 system-ui, sans-serif; margin-bottom: 0; }
+  main[data-study] header .context { color: #52616a; }
+  main[data-study] header .intro { display: none; }
+  main[data-study] .card { border-radius: 6px; background: white; border-color: #d5d9de; min-height: 36vh; display: flex; flex-direction: column; justify-content: center; }
+  main[data-study] .card-heading,
+  main[data-study] .card h3,
+  main[data-study] #reveler,
+  main[data-study] .card:not([data-revealed]) .answer,
+  main[data-study] .card:not([data-revealed]) .source { display: none; }
+  main[data-study] .sides { display: block; }
+  main[data-study] .question { max-width: 720px; margin: 0 auto; text-align: center; font-size: clamp(1.05rem, 3.2vw, 1.27rem); }
+  main[data-study] .answer,
+  main[data-study] .mask-answer { max-width: 720px; width: 100%; margin: 19px auto 0; padding: 16px 0 0; border: 0; border-top: 1px solid #d5d9de; border-radius: 0; background: none; }
+  main[data-study] .source { text-align: center; }
+  @media (max-width: 520px) {
+    .study-controls { grid-template-columns: 1fr 1fr; grid-template-areas: "status status" "reveal reveal" "previous next"; }
+  }
+  @media print { .view-switch, .study-controls { display: none !important; } }
 </style>
 </head>
 <body>
@@ -77,7 +107,10 @@
 <header>
   <p class="context">EDN 2027 · Item 361</p>
   <h1>Fractures de la cheville</h1>
-  <p>Brouillon de relecture · 4 propositions de rang A et 1 de rang B</p>
+  <p class="intro">Brouillon de relecture · 4 propositions de rang A et 1 de rang B</p>
+  <div class="view-switch" id="view-switch" hidden>
+    <button class="review-button" id="switch-view" type="button">Voir les cinq propositions</button>
+  </div>
 </header>
 <section class="card" aria-labelledby="titre-gravite">
   <div class="card-heading"><h2 id="titre-gravite">Gravité immédiate</h2><span class="rank">Rang A</span></div>
@@ -141,19 +174,91 @@
     <p>La <strong>congruence tibio-talienne est perdue</strong>. Sur le profil, le talus est déplacé en arrière du pilon tibial. C’est une <strong>luxation postérieure de cheville associée à la fracture</strong>.</p>
   </div>
 </section>
+<nav class="study-controls" id="study-controls" aria-label="Navigation entre les cartes" hidden>
+  <p id="study-position" aria-live="polite"></p>
+  <button class="review-button" id="study-previous" type="button">Précédente</button>
+  <button class="review-button" id="study-reveal" type="button" aria-expanded="false">Afficher la réponse</button>
+  <button class="review-button" id="study-next" type="button">Suivante</button>
+</nav>
 <footer>Référentiel de rang et de contenu · Collège français des chirurgiens orthopédistes et traumatologues, 5<sup>e</sup> édition, 2026, chapitre 18.</footer>
 </main>
 <script>
+  const review = document.querySelector('main');
+  const cards = Array.from(review.querySelectorAll('.card'));
+  const switchView = document.querySelector('#switch-view');
+  const studyControls = document.querySelector('#study-controls');
+  const position = document.querySelector('#study-position');
+  const previous = document.querySelector('#study-previous');
+  const next = document.querySelector('#study-next');
+  const studyReveal = document.querySelector('#study-reveal');
   const revealButton = document.querySelector('#reveler');
   const targetMask = document.querySelector('#masque-cible');
   const maskAnswer = document.querySelector('#verso-masque');
-  revealButton.addEventListener('click', () => {
-    const reveal = maskAnswer.hidden;
+  let study = true;
+  let cardIndex = 0;
+  let answerShown = false;
+
+  function setMaskRevealed(reveal) {
     targetMask.hidden = reveal;
     maskAnswer.hidden = !reveal;
     revealButton.setAttribute('aria-expanded', String(reveal));
     revealButton.textContent = reveal ? 'Revenir au recto du masque' : 'Afficher le verso du masque';
+  }
+
+  function showStudyState() {
+    review.toggleAttribute('data-study', study);
+    studyControls.hidden = !study;
+    switchView.textContent = study ? 'Voir les cinq propositions' : 'Réviser une carte à la fois';
+    cards.forEach((card, index) => {
+      card.hidden = study && index !== cardIndex;
+      card.toggleAttribute('data-revealed', study && index === cardIndex && answerShown);
+    });
+    const rank = cards[cardIndex].querySelector('.rank').textContent.trim();
+    position.textContent = 'Carte ' + (cardIndex + 1) + ' sur ' + cards.length + ' · ' + rank;
+    studyReveal.setAttribute('aria-expanded', String(answerShown));
+    studyReveal.textContent = answerShown ? 'Revoir le recto' : 'Afficher la réponse';
+    previous.disabled = cardIndex === 0;
+    next.disabled = cardIndex === cards.length - 1;
+    setMaskRevealed(study && cards[cardIndex].classList.contains('mask-card') && answerShown);
+  }
+
+  function moveCard(offset) {
+    const destination = cardIndex + offset;
+    if (destination < 0 || destination >= cards.length) return;
+    cardIndex = destination;
+    answerShown = false;
+    showStudyState();
+    cards[cardIndex].scrollIntoView({block: "start"});
+    studyReveal.focus({preventScroll: true});
+  }
+
+  switchView.addEventListener('click', () => {
+    study = !study;
+    answerShown = false;
+    showStudyState();
   });
+  studyReveal.addEventListener('click', () => {
+    answerShown = !answerShown;
+    showStudyState();
+  });
+  previous.addEventListener('click', () => moveCard(-1));
+  next.addEventListener('click', () => moveCard(1));
+  revealButton.addEventListener('click', () => setMaskRevealed(maskAnswer.hidden));
+
+  document.addEventListener('keydown', (event) => {
+    if (!study || event.key !== ' ' || event.repeat || event.altKey || event.ctrlKey || event.metaKey ||
+        event.target.closest?.('a, button:not(#study-reveal), input, textarea, select, [contenteditable]')) return;
+    event.preventDefault();
+    if (answerShown) {
+      moveCard(1);
+    } else {
+      answerShown = true;
+      showStudyState();
+    }
+  });
+
+  document.querySelector('#view-switch').hidden = false;
+  showStudyState();
 </script>
 </body>
 </html>
