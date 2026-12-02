@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Relecture des propositions de rang A et B pour les items 362 et 363 des EDN.">
+  <title>Orthopédie · Items 362 et 363 · Relecture EDN</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #162631;
+      --muted: #4b606d;
+      --accent: #205978;
+      --edge: #cbd9e1;
+      --surface: #fff;
+      --background: #f0f5f8;
+      font: 100%/1.6 system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; color: var(--ink); background: var(--background); }
+    main { max-width: 53rem; margin-inline: auto; padding: 2rem clamp(1rem, 4vw, 2.5rem) 2.5rem; }
+    h1 { margin: .15rem 0 .35rem; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.18; letter-spacing: -.025em; }
+    h2 { margin: 0; font-size: 1.1rem; line-height: 1.35; }
+    p { margin: 0; }
+    header { margin-bottom: 1.35rem; }
+    .context { color: var(--accent); font-weight: 720; }
+    .description, .position, .sources, .card-rank { color: var(--muted); }
+    .toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-bottom: 1rem; }
+    .select-field { display: grid; flex: 1 1 16rem; gap: .25rem; min-width: 0; }
+    label { color: var(--muted); font-weight: 650; }
+    button, select {
+      min-height: 2.75rem;
+      border: 1px solid var(--edge);
+      border-radius: .55rem;
+      padding: .5rem .85rem;
+      color: var(--ink);
+      background: var(--surface);
+      font: inherit;
+    }
+    select { width: 100%; }
+    button { cursor: pointer; }
+    button:disabled { color: #64737c; cursor: default; }
+    button:not(:disabled):hover { border-color: var(--accent); }
+    :focus-visible { outline: 3px solid #185a80; outline-offset: 3px; }
+    .cards { display: grid; gap: .8rem; }
+    .card { padding: clamp(1rem, 4vw, 1.8rem); border: 1px solid var(--edge); border-radius: .75rem; background: var(--surface); }
+    .card-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem .7rem; margin-bottom: .65rem; }
+    [data-study] .card-meta { display: none; }
+    .question { font-size: clamp(1.05rem, 2.6vw, 1.28rem); font-weight: 640; }
+    .answer { border-top: 1px solid var(--edge); margin-top: 1rem; padding-top: .9rem; }
+    .answer ul { padding-inline-start: 1.25rem; margin: 0; }
+    .answer li + li { margin-top: .4rem; }
+    figure { margin: .85rem 0 0; }
+    img { display: block; max-width: 100%; width: auto; height: auto; border-radius: .35rem; }
+    .sources { display: flex; flex-wrap: wrap; gap: .2rem .8rem; margin-top: .85rem; font-size: .9rem; }
+    a { color: var(--accent); text-underline-offset: .15em; }
+    .navigation { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+    .navigation button { flex: 1; }
+    #reveal { flex: 2; background: var(--accent); color: white; border-color: var(--accent); font-weight: 680; }
+    .position { margin-bottom: .45rem; font-variant-numeric: tabular-nums; }
+    footer { margin-top: 1.6rem; padding-top: .75rem; border-top: 1px solid var(--edge); color: var(--muted); font-size: .9rem; }
+    @media (max-width: 32rem) {
+      main { padding-top: 1.25rem; }
+      #view-mode { width: 100%; }
+      .navigation button { padding-inline: .5rem; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="context">EDN 2027 · Orthopédie</p>
+    <h1>Items 362 et 363</h1>
+    <p class="description">26 propositions de rang A et B à valider.</p>
+  </header>
+  <div class="toolbar" id="toolbar" hidden>
+    <div class="select-field">
+      <label for="scope">Cartes à relire</label>
+      <select id="scope">
+        <option value="all">Les deux items</option>
+        <option value="362">362 · Prothèses et ostéosynthèses</option>
+        <option value="363">363 · Fractures fréquentes de l’adulte</option>
+        <option value="femur">363 · Fémur proximal</option>
+        <option value="radius">363 · Radius distal</option>
+      </select>
+    </div>
+    <button id="view-mode" type="button">Voir toutes les cartes</button>
+  </div>
+  <p class="position" id="position" aria-live="polite" hidden></p>
+  <div class="cards" id="cards">
+    <article class="card" id="carte-osteo-1" data-item="362" data-topic="osteo" data-rank="A">
+      <div class="card-meta">
+        <h2>Ostéosynthèse et prothèse articulaire</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang A</span>
+      </div>
+      <p class="question">Quel est le but d’une ostéosynthèse et celui d’une prothèse articulaire ?</p>
+      <div class="answer" id="carte-osteo-1-verso">
+        <ul>
+          <li>Ostéosynthèse. Maintenir des fragments osseux dans la position voulue à l’aide de matériel fixé dans l’os.</li>
+          <li>Prothèse articulaire. Implant qui remplace tout ou partie des surfaces articulaires afin de diminuer la douleur et de rétablir la fonction.</li>
+          <li>L’arthroplastie désigne l’intervention qui restaure la fonction articulaire, avec ou sans implant.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=380">Collège, 5e édition, p. 380</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=385">Collège, 5e édition, p. 385</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-osteo-2" data-item="362" data-topic="osteo" data-rank="B">
+      <div class="card-meta">
+        <h2>Consolidation clinique et radiologique</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang B</span>
+      </div>
+      <p class="question">Quels critères distinguent consolidation clinique et consolidation radiologique ?</p>
+      <div class="answer" id="carte-osteo-2-verso">
+        <ul>
+          <li>Clinique. Foyer indolore et sans mobilité, avec possibilité d’utiliser le segment ou de le mettre en charge.</li>
+          <li>Radiologique. Pont osseux visible sur au moins trois des quatre corticales, sur les clichés de face et de profil.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=377">Collège, 5e édition, p. 377</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-osteo-3" data-item="362" data-topic="osteo" data-rank="B">
+      <div class="card-meta">
+        <h2>Échec mécanique d’une ostéosynthèse</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang B</span>
+      </div>
+      <p class="question">Quand suspecter un échec mécanique d’une ostéosynthèse et quel examen le confirme ?</p>
+      <div class="answer" id="carte-osteo-3-verso">
+        <ul>
+          <li>Douleur, mobilité anormale du foyer ou déformation secondaire.</li>
+          <li>La radiographie de contrôle recherche un déplacement secondaire, une migration, une déformation ou une rupture du matériel.</li>
+          <li>L’échec mécanique peut précéder ou compliquer une pseudarthrose.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=383">Collège, 5e édition, p. 383</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384">Collège, 5e édition, p. 384</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-osteo-4" data-item="362" data-topic="osteo" data-rank="B">
+      <div class="card-meta">
+        <h2>Infection d’ostéosynthèse et stratégie sur le matériel</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang B</span>
+      </div>
+      <p class="question">En cas d’infection d’une ostéosynthèse, de quoi dépendent le geste sur le matériel et le moment de l’antibiothérapie ?</p>
+      <div class="answer" id="carte-osteo-4-verso">
+        <ul>
+          <li>La stratégie spécialisée associe débridement, prélèvements profonds et antibiothérapie adaptée. La décision de conserver, retirer ou remplacer le matériel dépend notamment de la stabilité du montage et de l’état de consolidation.</li>
+          <li>Les prélèvements précèdent généralement l’antibiothérapie si l’état le permet. En cas de choc septique ou de forte probabilité de sepsis, l’antibiothérapie doit être instaurée immédiatement.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=378">Collège, 5e édition, p. 378</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=382">Collège, 5e édition, p. 382</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/31659475/">Consensus international sur l’infection liée à une fracture</a>
+          <a href="https://www.has-sante.fr/upload/docs/application/pdf/2025-02/reco_sepsis.pdf#page=41">HAS, sepsis, 2025</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-osteo-5" data-item="362" data-topic="osteo" data-rank="A">
+      <div class="card-meta">
+        <h2>Signes d’alerte après ostéosynthèse</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang A</span>
+      </div>
+      <p class="question">Après ostéosynthèse, quels signes font suspecter une infection du site opératoire ?</p>
+      <div class="answer" id="carte-osteo-5-verso">
+        <ul>
+          <li>Rougeur, chaleur ou douleur cicatricielle, écoulement purulent possible. Rechercher aussi des adénopathies, de la fièvre, une tachycardie et des signes de sepsis.</li>
+          <li>Une plaie qui se rouvre après avoir cicatrisé fait fortement suspecter une infection. Une désunion justifie une évaluation urgente.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=382">Collège, 5e édition, p. 382</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=383">Collège, 5e édition, p. 383</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-osteo-6" data-item="362" data-topic="osteo" data-rank="A">
+      <div class="card-meta">
+        <h2>Désunion cicatricielle sur prothèse</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang A</span>
+      </div>
+      <p class="question">Après implantation d’une prothèse de hanche ou de genou, que doit faire évoquer une désunion de la cicatrice ?</p>
+      <div class="answer" id="carte-osteo-6-verso">
+        <ul>
+          <li>Une infection sur prothèse, même en l’absence de fièvre ou d’écoulement purulent. Demander rapidement un avis à l’équipe orthopédique.</li>
+          <li>La NFS et la cinétique de la CRP contribuent au bilan selon le contexte. Dans le premier mois, en cas de signes évocateurs ou de doute, l’équipe réalise une ponction articulaire pour documenter l’infection.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=383">Collège, 5e édition, p. 383</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=385">Collège, 5e édition, p. 385</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=386">Collège, 5e édition, p. 386</a>
+          <a href="https://www.has-sante.fr/jcms/c_1228574/fr/prothese-de-hanche-ou-de-genou-diagnostic-et-prise-en-charge-de-l-infection-dans-le-mois-suivant-l-implantation">HAS, infection de prothèse dans le premier mois</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-osteo-7" data-item="362" data-topic="osteo" data-rank="A">
+      <div class="card-meta">
+        <h2>Luxation d’une prothèse de hanche</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang A</span>
+      </div>
+      <p class="question">Devant douleur brutale, déformation et impotence totale sur une prothèse de hanche, que suspecter et comment la confirmer ?</p>
+      <div class="answer" id="carte-osteo-7-verso">
+        <ul>
+          <li>Suspecter une luxation. Confirmer par des radiographies de face et de profil de l’articulation concernée.</li>
+          <li>Réduction urgente sous anesthésie générale en milieu hospitalier.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=386">Collège, 5e édition, p. 386</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-osteo-8" data-item="362" data-topic="osteo" data-rank="A">
+      <div class="card-meta">
+        <h2>Fracture périprothétique après traumatisme</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang A</span>
+      </div>
+      <p class="question">Après une chute sur un membre porteur d’une prothèse, quel bilan demander si une fracture périprothétique est suspectée ?</p>
+      <div class="answer" id="carte-osteo-8-verso">
+        <ul>
+          <li>Douleur, déformation et impotence fonctionnelle totale orientent le diagnostic.</li>
+          <li>Radiographies de face et de profil de l’os concerné. Un scanner peut préciser les fragments masqués par l’implant et rechercher un descellement.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=387">Collège, 5e édition, p. 387</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-osteo-9" data-item="362" data-topic="osteo" data-rank="B">
+      <div class="card-meta">
+        <h2>Douleur persistante sur prothèse</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang B</span>
+      </div>
+      <p class="question">Devant une douleur persistante après pose d’une prothèse articulaire, quelles causes rechercher et par quel bilan commencer ?</p>
+      <div class="answer" id="carte-osteo-9-verso">
+        <ul>
+          <li>Rechercher une infection, un descellement, une instabilité, une fracture ou un conflit avec les tissus mous. Envisager aussi un syndrome douloureux régional complexe ou une douleur projetée.</li>
+          <li>Le bilan s’appuie sur l’examen, des radiographies de face et de profil et une NFS avec CRP. Les examens complémentaires sont orientés par la cause suspectée.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=389">Collège, 5e édition, p. 389</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-osteo-10" data-item="362" data-topic="osteo" data-rank="B">
+      <div class="card-meta">
+        <h2>Raideur et ossifications après arthroplastie</h2>
+        <span class="card-rank">362 · Prothèses et ostéosynthèses · Rang B</span>
+      </div>
+      <p class="question">Devant une raideur après arthroplastie, quels éléments font évoquer des ossifications hétérotopiques ?</p>
+      <div class="answer" id="carte-osteo-10-verso">
+        <ul>
+          <li>Des formations d’os mature apparaissent dans les tissus mous périarticulaires. Elles peuvent s’accompagner de douleurs et d’une limitation des amplitudes. L’ankylose est possible dans les formes sévères.</li>
+          <li>Les radiographies montrent les ossifications et peuvent révéler des ponts osseux.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=388">Collège, 5e édition, p. 388</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=389">Collège, 5e édition, p. 389</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-femur-1" data-item="363" data-topic="femur" data-rank="A">
+      <div class="card-meta">
+        <h2>Délai opératoire</h2>
+        <span class="card-rank">363 · Fémur proximal · Rang A</span>
+      </div>
+      <p class="question">Fracture du fémur proximal. Quand le Collège distingue-t-il une urgence chirurgicale immédiate d’une chirurgie précoce ?</p>
+      <div class="answer" id="carte-femur-1-verso">
+        <ul>
+          <li><strong>Fracture cervicale déplacée avant 50 ans.</strong> Le Collège vise une chirurgie conservatrice dans les six premières heures, pour limiter le risque d’ostéonécrose.</li>
+          <li><strong>Sujet âgé stable.</strong> Organiser une chirurgie précoce. La HAS vise 24 à 48 heures après le diagnostic et recommande de corriger rapidement les comorbidités qui peuvent l’être. En cas de pathologie grave instable, le bénéfice et le risque d’un report sont évalués par l’équipe.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=391">Collège, 5e éd., p. 391</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=400">Collège, 5e éd., p. 400</a>
+          <a href="https://www.has-sante.fr/upload/docs/application/pdf/2018-05/orthogeriatrie_et_fracture_de_la_hanche_-_fiche_points_cles.pdf#page=4">HAS · Orthogériatrie et fracture de la hanche, fiche p. 4</a>
+          <a href="https://www.has-sante.fr/jcms/c_2801173/fr/orthogeriatrie-et-fracture-de-la-hanche">HAS · Délai de 24 à 48 heures</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-femur-2" data-item="363" data-topic="femur" data-rank="A">
+      <div class="card-meta">
+        <h2>Examen clinique</h2>
+        <span class="card-rank">363 · Fémur proximal · Rang A</span>
+      </div>
+      <p class="question">Après une chute, quels signes font évoquer une fracture du fémur proximal et quels signes de gravité faut-il rechercher au membre ?</p>
+      <div class="answer" id="carte-femur-2-verso">
+        <ul>
+          <li>Douleur inguinale, impotence fonctionnelle et <strong>clinostatisme</strong>, avec impossibilité de décoller le talon du lit. La déformation typique associe raccourcissement, rotation externe et adduction.</li>
+          <li>Une fracture cervicale engrenée ou peu déplacée peut laisser une impotence partielle et une position d’aspect normal. Contrôler la peau, les pouls distaux, la motricité et la sensibilité.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=395">Collège, 5e éd., p. 395</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=396">Collège, 5e éd., p. 396</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-femur-3" data-item="363" data-topic="femur" data-rank="A">
+      <div class="card-meta">
+        <h2>Score de Parker</h2>
+        <span class="card-rank">363 · Fémur proximal · Rang A</span>
+      </div>
+      <p class="question">Après fracture de la hanche, quelles activités le score de Parker évalue-t-il et comment les cote-t-on ?</p>
+      <div class="answer" id="carte-femur-3-verso">
+        <ul>
+          <li>Il évalue la mobilité <strong>avant la fracture</strong> pour trois activités. Marche à domicile, marche à l’extérieur et courses.</li>
+          <li>Pour chaque activité, compter <strong>3</strong> sans aide ni difficulté, <strong>2</strong> avec une aide technique, <strong>1</strong> avec l’aide d’une personne, <strong>0</strong> si elle est impossible. Total de <strong>0 à 9</strong>.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=396">Collège, 5e éd., p. 396, fig. 5</a>
+          <a href="https://www.has-sante.fr/jcms/c_596139/rapport-d-evaluation-des-protheses-de-hanche#page=114">HAS · Évaluation des prothèses de hanche, tableau 25</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/8376443/">Parker et Palmer · étude originale</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-femur-4" data-item="363" data-topic="femur" data-rank="A">
+      <div class="card-meta">
+        <h2>Fracture du col sur un cliché de face</h2>
+        <span class="card-rank">363 · Fémur proximal · Rang A</span>
+      </div>
+      <p class="question">Après une chute, quel diagnostic et quels signes radiographiques retiens-tu sur ce cliché de face de la hanche ?</p>
+      <figure><img src="femur-col-recto.png" class="radiograph" alt="Radiographie de face de la hanche après une chute"></figure>
+      <div class="answer" id="carte-femur-4-verso">
+        <ul>
+          <li><strong>Fracture déplacée du col du fémur droit.</strong> Le contour cortical du col est interrompu. Le reste du fémur n’est plus aligné avec le fragment portant la tête, qui reste dans l’acétabulum.</li>
+          <li><strong>Repère Garden, rang B.</strong> La perte complète de contact du foyer correspond au type IV.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=407">Collège, 5e éd., p. 407</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=398">Collège, 5e éd., p. 398</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-femur-5" data-item="363" data-topic="femur" data-rank="B">
+      <div class="card-meta">
+        <h2>Traitement d’une fracture cervicale</h2>
+        <span class="card-rank">363 · Fémur proximal · Rang B</span>
+      </div>
+      <p class="question">Dans le schéma du Collège, quels éléments orientent vers une ostéosynthèse ou une prothèse pour une fracture cervicale ?</p>
+      <div class="answer" id="carte-femur-5-verso">
+        <ul>
+          <li><strong>Avant 50 ans, bon état général.</strong> Ostéosynthèse pour conserver la tête fémorale. Une prothèse totale peut être indiquée secondairement en cas d’ostéonécrose ou de pseudarthrose.</li>
+          <li><strong>Entre 50 et 80 ans.</strong> Le choix dépend du terrain et du type de fracture. Pour Garden I ou II, retenir l’ostéosynthèse. Pour Garden III avec Pauwels I ou II, l’ostéosynthèse ou la prothèse totale sont envisageables. Pour Garden III avec Pauwels III, ou pour Garden IV, le Collège retient la prothèse totale.</li>
+          <li><strong>Après 80 ans, facteurs de risque importants ou faible autonomie.</strong> Le chapitre indique la prothèse intermédiaire de hanche. Le choix reste individualisé selon l’état général et l’autonomie.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=402">Collège, 5e éd., p. 402</a>
+          <a href="https://www.has-sante.fr/jcms/c_2743741/">HAS · Chirurgie des fractures du fémur proximal chez le sujet âgé</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-femur-6" data-item="363" data-topic="femur" data-rank="B">
+      <div class="card-meta">
+        <h2>Thromboprophylaxie postopératoire</h2>
+        <span class="card-rank">363 · Fémur proximal · Rang B</span>
+      </div>
+      <p class="question">Après chirurgie d’une fracture du fémur proximal, que recommandent la SFAR et le GIHP pour la thromboprophylaxie médicamenteuse ?</p>
+      <div class="answer" id="carte-femur-6-verso">
+        <ul>
+          <li>Les recommandations françaises 2024 préconisent <strong>quatre semaines</strong> d’anticoagulant prophylactique après la chirurgie, par <strong>HBPM ou fondaparinux</strong>. Le choix tient compte du risque hémorragique et des contre-indications, notamment de la fonction rénale.</li>
+          <li>En cas de chirurgie retardée, discuter un début préopératoire selon le protocole et le contexte clinique.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=400">Collège, 5e éd., p. 400</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=404">Collège, 5e éd., p. 404</a>
+          <a href="https://sfar.org/wp-content/uploads/2024/05/240516-Txt-definitif-.pdf#page=21">SFAR–GIHP 2024 · Prévention de la maladie thromboembolique, p. 21</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-femur-7" data-item="363" data-topic="femur" data-rank="B">
+      <div class="card-meta">
+        <h2>Ostéonécrose débutante et implant</h2>
+        <span class="card-rank">363 · Fémur proximal · Rang B</span>
+      </div>
+      <p class="question">Quel examen aide à diagnostiquer une ostéonécrose précoce après fracture cervicale, et que vérifier si un implant est présent ?</p>
+      <div class="answer" id="carte-femur-7-verso">
+        <ul>
+          <li><strong>IRM</strong> pour l’ostéonécrose débutante. Vérifier la référence de l’implant et son statut <strong>MR Safe</strong> ou <strong>MR Conditional</strong>. Respecter les conditions du fabricant. L’équipe d’imagerie vérifie la faisabilité si le statut est incertain.</li>
+          <li>À un stade avancé, les radiographies peuvent montrer un effondrement sous-chondral et une perte de sphéricité de la tête fémorale.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=404">Collège, 5e éd., p. 404</a>
+          <a href="https://www.has-sante.fr/jcms/p_3421331/fr/evaluation-de-la-compatibilite-irm-des-dispositifs-medicaux-implantables-guide#page=17">HAS · Sécurité en IRM chez le porteur d’un implant, p. 17</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-femur-8" data-item="363" data-topic="femur" data-rank="A">
+      <div class="card-meta">
+        <h2>Organisation orthogériatrique</h2>
+        <span class="card-rank">363 · Fémur proximal · Rang A</span>
+      </div>
+      <p class="question">Chez le sujet âgé avec fracture du fémur proximal, que faut-il évaluer et prendre en charge autour de l’intervention ?</p>
+      <div class="answer" id="carte-femur-8-verso">
+        <ul>
+          <li>Évaluer l’autonomie antérieure, l’état cognitif, l’hydratation et la nutrition. Repérer l’anémie et les décompensations cardio-respiratoires, rénales ou métaboliques. Adapter les traitements à la fonction rénale et corriger rapidement les troubles corrigeables.</li>
+          <li>Coordonner orthopédie, anesthésie et gériatrie pour traiter la douleur, prévenir les complications du décubitus et organiser la mobilisation précoce ainsi que la prévention des nouvelles chutes et fractures.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=392">Collège, 5e éd., p. 392</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=403">Collège, 5e éd., p. 403</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=404">Collège, 5e éd., p. 404</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=405">Collège, 5e éd., p. 405</a>
+          <a href="https://www.has-sante.fr/jcms/c_2801173/fr/orthogeriatrie-et-fracture-de-la-hanche">HAS · Orthogériatrie et fracture de la hanche</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-radius-1" data-item="363" data-topic="radius" data-rank="A">
+      <div class="card-meta">
+        <h2>Gravité immédiate du radius distal</h2>
+        <span class="card-rank">363 · Radius distal · Rang A</span>
+      </div>
+      <p class="question">Fracture du radius distal. Quels signes de gravité rechercher à l’examen immédiat ?</p>
+      <div class="answer" id="carte-radius-1-verso">
+        <ul>
+          <li>Vasculaire. Pouls radial et ulnaire, temps de recoloration cutanée et recherche d’un saignement actif.</li>
+          <li>Cutanée. Plaie communiquant avec le foyer et souffrance de la peau en regard d’un déplacement important.</li>
+          <li>Neurologique. Tester la sensibilité palmaire du pouce, de l’index et du majeur pour le nerf médian.</li>
+          <li>Tendineux. Vérifier l’extension active de l’interphalangienne du pouce en recherchant une atteinte du long extenseur.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=413">Collège, 5e édition, p. 413</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-radius-2" data-item="363" data-topic="radius" data-rank="A">
+      <div class="card-meta">
+        <h2>Radiographie de Pouteau-Colles</h2>
+        <span class="card-rank">363 · Radius distal · Rang A</span>
+      </div>
+      <p class="question">Sur ces clichés de face et de profil d’un poignet traumatisé, quel est le diagnostic et quels sont les trois déplacements à repérer ?</p>
+      <figure><img src="Pouteau-Colles-recto.png" class="radiograph" alt="Radiographies du poignet de face et de profil"></figure>
+      <div class="answer" id="carte-radius-2-verso">
+        <ul>
+          <li>Fracture extra-articulaire du radius distal à déplacement dorsal, dite de Pouteau-Colles.</li>
+          <li>De profil, bascule dorsale du fragment épiphysaire. De face, raccourcissement du radius par impaction et horizontalisation de la ligne bistyloïdienne par tassement latéral.</li>
+        </ul>
+      <figure><img src="Pouteau-Colles-verso.png" class="radiograph" alt="Radiographies avec les déplacements annotés"></figure>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=409">Collège, 5e édition, p. 409</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=412">Collège, 5e édition, p. 412</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-radius-3" data-item="363" data-topic="radius" data-rank="B">
+      <div class="card-meta">
+        <h2>Surveillance sous plâtre</h2>
+        <span class="card-rank">363 · Radius distal · Rang B</span>
+      </div>
+      <p class="question">Après traitement orthopédique d’une fracture du radius distal, comment programmer la surveillance et quand craindre un déplacement secondaire ?</p>
+      <div class="answer" id="carte-radius-3-verso">
+        <ul>
+          <li>Adapter la surveillance clinique et radiographique à la stabilité de la fracture et au contexte du patient.</li>
+          <li>Le risque de déplacement secondaire est surtout marqué les trois premières semaines. Selon la situation, un contrôle radiographique dans cette période puis à l’ablation de l’immobilisation peut suffire.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=417">Collège, 5e édition, p. 417</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=420">Collège, 5e édition, p. 420</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-radius-4" data-item="363" data-topic="radius" data-rank="B">
+      <div class="card-meta">
+        <h2>Suivi après plaque antérieure</h2>
+        <span class="card-rank">363 · Radius distal · Rang B</span>
+      </div>
+      <p class="question">Après ostéosynthèse du radius distal par plaque antérieure vissée, quels repères de suivi clinique et radiographique donne le Collège ?</p>
+      <div class="answer" id="carte-radius-4-verso">
+        <ul>
+          <li>Contrôler la cicatrisation, la fonction et la consolidation vers 2 à 3 semaines, puis vers 2 à 3 mois, selon l’évolution.</li>
+          <li>Pour le brochage, le chapitre donne d’autres repères. J15 puis J45, avec ablation habituelle des broches à J45 après confirmation de la consolidation.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=417">Collège, 5e édition, p. 417</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=418">Collège, 5e édition, p. 418</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-radius-5" data-item="363" data-topic="radius" data-rank="B">
+      <div class="card-meta">
+        <h2>Orthèse amovible</h2>
+        <span class="card-rank">363 · Radius distal · Rang B</span>
+      </div>
+      <p class="question">Dans quelle fracture du radius distal une orthèse amovible est-elle une alternative au plâtre ?</p>
+      <div class="answer" id="carte-radius-5-verso">
+        <ul>
+          <li>Dans une fracture stable, peu déplacée ou non déplacée.</li>
+          <li>Quand une manchette plâtrée ou en résine est retenue, le Collège décrit une contention de 4 à 6 semaines.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=417">Collège, 5e édition, p. 417</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=419">Collège, 5e édition, p. 419</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-radius-6" data-item="363" data-topic="radius" data-rank="B">
+      <div class="card-meta">
+        <h2>Rééducation du poignet</h2>
+        <span class="card-rank">363 · Radius distal · Rang B</span>
+      </div>
+      <p class="question">Quels sont les principes de mobilisation et de rééducation après une fracture du radius distal ?</p>
+      <div class="answer" id="carte-radius-6-verso">
+        <ul>
+          <li>Mobiliser les doigts pendant l’immobilisation pour limiter l’enraidissement. Surélever le membre au début pour limiter l’œdème.</li>
+          <li>La rééducation est précoce et adaptée à l’évolution. Une autorééducation expliquée peut suffire. La kinésithérapie supervisée dépend des besoins.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=419">Collège, 5e édition, p. 419</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-radius-7" data-item="363" data-topic="radius" data-rank="B">
+      <div class="card-meta">
+        <h2>SDRC de type 1</h2>
+        <span class="card-rank">363 · Radius distal · Rang B</span>
+      </div>
+      <p class="question">Après une fracture du radius distal, quelle fréquence le Collège rapporte-t-il pour le SDRC de type 1 et quels signes évoquent ce diagnostic ?</p>
+      <div class="answer" id="carte-radius-7-verso">
+        <ul>
+          <li>La 5e édition rapporte une prévalence de 1 à 10 %.</li>
+          <li>Douleur, œdème, chaleur et enraidissement du poignet et des doigts.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=420">Collège, 5e édition, p. 420</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-radius-8" data-item="363" data-topic="radius" data-rank="B">
+      <div class="card-meta">
+        <h2>Épidémiologie du radius distal</h2>
+        <span class="card-rank">363 · Radius distal · Rang B</span>
+      </div>
+      <p class="question">Dans quel contexte le Collège situe-t-il les fractures du radius distal et comment leur fréquence varie-t-elle avec l’âge et le sexe ?</p>
+      <div class="answer" id="carte-radius-8-verso">
+        <ul>
+          <li>Elles comptent parmi les traumatismes osseux les plus fréquents, avec les fractures du fémur proximal.</li>
+          <li>Le radius distal est un site de fracture lié à l’ostéoporose, comme le rachis et le fémur proximal.</li>
+          <li>Elles prédominent chez les hommes avant 40 ans. Après cet âge, leur fréquence augmente chez les femmes.</li>
+        </ul>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=410">Collège, 5e édition, p. 410</a>
+        </p>
+      </div>
+    </article>
+  </div>
+  <nav class="navigation" id="navigation" aria-label="Passer d’une carte à l’autre" hidden>
+    <button id="previous" type="button">Précédente</button>
+    <button id="reveal" type="button" aria-expanded="false">Afficher la réponse</button>
+    <button id="next" type="button">Suivante</button>
+  </nav>
+  <footer>
+    <a href="https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000048038973">Programme national</a>
+    · <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=373">Collège d’orthopédie, 5e édition</a>
+  </footer>
+</main>
+<script>
+  const cardsContainer = document.querySelector('#cards');
+  const allCards = Array.from(cardsContainer.querySelectorAll('.card'));
+  const scope = document.querySelector('#scope');
+  const position = document.querySelector('#position');
+  const navigation = document.querySelector('#navigation');
+  const previous = document.querySelector('#previous');
+  const next = document.querySelector('#next');
+  const reveal = document.querySelector('#reveal');
+  const viewMode = document.querySelector('#view-mode');
+  let activeCards = allCards;
+  let index = 0;
+  let study = true;
+  let revealed = false;
+
+  function render() {
+    const current = activeCards[index];
+    cardsContainer.toggleAttribute('data-study', study);
+    for (const card of allCards) {
+      card.hidden = study ? card !== current : !activeCards.includes(card);
+      card.querySelector('.answer').hidden = study && (card !== current || !revealed);
+    }
+    position.textContent = study
+      ? 'Carte ' + (index + 1) + ' sur ' + activeCards.length + ' · Rang ' + current.dataset.rank
+      : activeCards.length + ' cartes';
+    navigation.hidden = !study;
+    previous.disabled = index === 0;
+    next.disabled = index === activeCards.length - 1;
+    reveal.textContent = revealed ? 'Revoir le recto' : 'Afficher la réponse';
+    reveal.setAttribute('aria-expanded', String(revealed));
+    reveal.setAttribute('aria-controls', current.id + '-verso');
+    viewMode.textContent = study ? 'Voir toutes les cartes' : 'Réviser une carte à la fois';
+  }
+
+  function move(offset) {
+    const destination = index + offset;
+    if (destination < 0 || destination >= activeCards.length) return;
+    index = destination;
+    revealed = false;
+    render();
+    position.scrollIntoView({block: 'nearest'});
+  }
+
+  scope.addEventListener('change', () => {
+    activeCards = scope.value === 'all' ? allCards : allCards.filter(card =>
+      card.dataset.item === scope.value || card.dataset.topic === scope.value
+    );
+    index = 0;
+    revealed = false;
+    render();
+  });
+  viewMode.addEventListener('click', () => {
+    study = !study;
+    revealed = false;
+    render();
+  });
+  reveal.addEventListener('click', () => {
+    revealed = !revealed;
+    render();
+  });
+  previous.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  document.querySelector('#toolbar').hidden = false;
+  position.hidden = false;
+  render();
+</script>
+</body>
+</html>
