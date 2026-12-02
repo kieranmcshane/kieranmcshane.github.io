@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Relecture des propositions de rang A et B pour les items 364 et 365 des EDN.">
+  <title>Orthopédie · Items 364 et 365 · Relecture EDN</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #162631;
+      --muted: #4b606d;
+      --accent: #205978;
+      --edge: #cbd9e1;
+      --surface: #fff;
+      --background: #f0f5f8;
+      font: 100%/1.6 system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; color: var(--ink); background: var(--background); }
+    main { max-width: 53rem; margin-inline: auto; padding: 2rem clamp(1rem, 4vw, 2.5rem) 2.5rem; }
+    h1 { margin: .15rem 0 .35rem; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.18; letter-spacing: -.025em; }
+    h2 { margin: 0; font-size: 1.1rem; line-height: 1.35; }
+    p { margin: 0; }
+    header { margin-bottom: 1.35rem; }
+    .context { color: var(--accent); font-weight: 720; }
+    .description, .position, .sources, .card-rank { color: var(--muted); }
+    .toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-bottom: 1rem; }
+    .select-field { display: grid; flex: 1 1 16rem; gap: .25rem; min-width: 0; }
+    label { color: var(--muted); font-weight: 650; }
+    button, select {
+      min-height: 2.75rem;
+      border: 1px solid var(--edge);
+      border-radius: .55rem;
+      padding: .5rem .85rem;
+      color: var(--ink);
+      background: var(--surface);
+      font: inherit;
+    }
+    select { width: 100%; }
+    button { cursor: pointer; }
+    button:disabled { color: #64737c; cursor: default; }
+    button:not(:disabled):hover { border-color: var(--accent); }
+    :focus-visible { outline: 3px solid #185a80; outline-offset: 3px; }
+    .cards { display: grid; gap: .8rem; }
+    .card { padding: clamp(1rem, 4vw, 1.8rem); border: 1px solid var(--edge); border-radius: .75rem; background: var(--surface); }
+    .card-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem .7rem; margin-bottom: .65rem; }
+    [data-study] .card-meta { display: none; }
+    .question { font-size: clamp(1.05rem, 2.6vw, 1.28rem); font-weight: 640; }
+    .answer { border-top: 1px solid var(--edge); margin-top: 1rem; padding-top: .9rem; }
+    .answer ul { padding-inline-start: 1.25rem; margin: 0; }
+    .answer li + li { margin-top: .4rem; }
+    .review-note { margin-top: .9rem; color: var(--muted); font-size: .9rem; }
+    .sources { display: flex; flex-wrap: wrap; gap: .2rem .8rem; margin-top: .85rem; font-size: .9rem; }
+    a { color: var(--accent); text-underline-offset: .15em; }
+    .navigation { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+    .navigation button { flex: 1; }
+    #reveal { flex: 2; background: var(--accent); color: white; border-color: var(--accent); font-weight: 680; }
+    .position { margin-bottom: .45rem; font-variant-numeric: tabular-nums; }
+    footer { margin-top: 1.6rem; padding-top: .75rem; border-top: 1px solid var(--edge); color: var(--muted); font-size: .9rem; }
+    @media (max-width: 32rem) {
+      main { padding-top: 1.25rem; }
+      #view-mode { width: 100%; }
+      .navigation button { padding-inline: .5rem; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="context">EDN 2027 · Orthopédie</p>
+    <h1>Items 364 et 365</h1>
+    <p class="description">13 propositions de rang A et B à valider.</p>
+  </header>
+  <div class="toolbar" id="toolbar" hidden>
+    <div class="select-field">
+      <label for="scope">Cartes à relire</label>
+      <select id="scope">
+        <option value="all">Les deux items</option>
+        <option value="364">364 · Fractures de l’enfant</option>
+        <option value="365">365 · Surveillance sous plâtre ou résine</option>
+      </select>
+    </div>
+    <button id="view-mode" type="button">Voir toutes les cartes</button>
+  </div>
+  <p class="position" id="position" aria-live="polite" hidden></p>
+  <div class="cards" id="cards">
+    <article class="card" id="carte-364-1" data-item="364" data-rank="A">
+      <div class="card-meta">
+        <h2>Fracture avant l’acquisition de la marche</h2>
+        <span class="card-rank">364 · Rang A</span>
+      </div>
+      <p class="question">Que doit faire suspecter une fracture chez un enfant qui ne marche pas encore, et quels éléments renforcent cette suspicion ?</p>
+      <div class="answer" id="carte-364-1-verso">
+        <ul>
+          <li>Une fracture avant l’acquisition de la marche doit faire envisager un traumatisme infligé, en particulier quand l’histoire ne décrit aucun traumatisme d’énergie suffisante.</li>
+          <li>Un mécanisme incompatible avec le développement de l’enfant, des récits changeants, des lésions associées ou des fractures multiples d’âges différents renforcent cette suspicion.</li>
+        </ul>
+        <p class="review-note">La note actuelle met d’abord en avant la chute accidentelle, alors que le Collège et la HAS demandent de considérer le contexte et l’âge de l’enfant.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=56">Collège, p. 54–56</a>
+          <a href="https://www.has-sante.fr/jcms/c_1760393/fr/maltraitance-chez-l-enfant-reperage-et-conduite-a-tenir">HAS, repérage de la maltraitance</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-364-2" data-item="364" data-rank="A">
+      <div class="card-meta">
+        <h2>Fracture en bois vert</h2>
+        <span class="card-rank">364 · Rang A</span>
+      </div>
+      <p class="question">Qu’est-ce qu’une fracture en bois vert chez l’enfant sur une radiographie ?</p>
+      <div class="answer" id="carte-364-2-verso">
+        <ul>
+          <li>C’est une fracture incomplète. La corticale du côté convexe se rompt et la corticale opposée reste continue en se déformant.</li>
+          <li>L’avant-bras est un site classique. La description d’une fracture associée de l’autre os est une constatation distincte.</li>
+        </ul>
+        <p class="review-note">La note actuelle répond « fracture des deux os de l’avant-bras ». La figure du Collège permet de reconnaître l’atteinte corticale qui définit le bois vert.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=55">Collège, p. 54–55, fig. 2</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-364-3" data-item="364" data-rank="A">
+      <div class="card-meta">
+        <h2>Fracture supracondylienne du coude</h2>
+        <span class="card-rank">364 · Rang A</span>
+      </div>
+      <p class="question">Quels signes de gravité faut-il documenter devant une fracture supracondylienne du coude chez l’enfant ?</p>
+      <div class="answer" id="carte-364-3-verso">
+        <ul>
+          <li>Inspecter la peau en regard de la déformation et rechercher une plaie.</li>
+          <li>Vérifier la coloration des doigts, le temps de recoloration capillaire et le pouls radial. Des doigts pâles ou une recoloration d’au moins trois secondes signalent une urgence vasculaire.</li>
+          <li>Tester et consigner la motricité et la sensibilité dans les territoires médian, radial et ulnaire. Une douleur disproportionnée ou croissante fait aussi craindre un syndrome des loges.</li>
+        </ul>
+        <p class="review-note">La carte à trous en place affiche une réponse « x ». Les autres cartes sur le testing peuvent garder leurs exercices ciblés.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=63">Collège, p. 63–64</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-364-4" data-item="364" data-rank="A">
+      <div class="card-meta">
+        <h2>Mécanisme de la fracture supracondylienne</h2>
+        <span class="card-rank">364 · Rang A</span>
+      </div>
+      <p class="question">Quel mécanisme et quel sens du déplacement sont les plus fréquents dans une fracture supracondylienne du coude chez l’enfant ?</p>
+      <div class="answer" id="carte-364-4-verso">
+        <ul>
+          <li>Une chute sur le membre supérieur, coude en extension.</li>
+          <li>Le fragment distal se déplace le plus souvent en arrière. Le chapitre donne environ 80 % de déplacements postérieurs.</li>
+        </ul>
+        <p class="review-note">La note donne environ 95 %. Si une proportion est conservée, la valeur est à attribuer à l’édition utilisée.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=63">Collège, p. 63</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-364-5" data-item="364" data-rank="A">
+      <div class="card-meta">
+        <h2>Critères d’Ottawa chez l’enfant</h2>
+        <span class="card-rank">364 · Rang A</span>
+      </div>
+      <p class="question">Quels critères d’Ottawa la HAS utilise-t-elle chez un enfant de 5 à 17 ans après une torsion de cheville ?</p>
+      <div class="answer" id="carte-364-5-verso">
+        <ul>
+          <li>En cas de douleur dans la zone malléolaire, rechercher une douleur osseuse à la pointe ou au bord postérieur des six derniers centimètres d’une malléole.</li>
+          <li>En cas de douleur dans la zone du médio-pied, rechercher une douleur osseuse au naviculaire ou à la base du cinquième métatarsien.</li>
+          <li>Rechercher une incapacité à faire quatre pas en appui immédiatement après le traumatisme et lors de la consultation.</li>
+        </ul>
+        <p class="review-note">La 5e édition cite aussi l’ecchymose immédiate dans son encadré. Cette carte formule les critères précis de la règle utilisée par la HAS.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=67">Collège, p. 67</a>
+          <a href="https://www.has-sante.fr/upload/docs/application/pdf/2025-05/_reco475_entorse_cheville_recommandation.pdf#page=8">HAS, recommandation 2025, p. 8</a>
+          <a href="https://www.has-sante.fr/upload/docs/application/pdf/2025-05/_reco475_entorse_de_cheville_argumentaire.pdf#page=27">HAS, critères d’Ottawa</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-364-6" data-item="364" data-rank="B">
+      <div class="card-meta">
+        <h2>Fracture de Mc Farland et croissance</h2>
+        <span class="card-rank">364 · Rang B</span>
+      </div>
+      <p class="question">Quelle complication doit être surveillée après une fracture de Mc Farland, même après une réduction anatomique ?</p>
+      <div class="answer" id="carte-364-6-verso">
+        <ul>
+          <li>Une épiphysiodèse du tibia distal, avec risque de trouble de croissance et de déformation progressive, notamment après un Salter IV en varus.</li>
+          <li>Le suivi orthopédique surveille la reprise de la croissance et l’axe de la cheville, même après une réduction anatomique.</li>
+        </ul>
+        <p class="review-note">Les cartes sur le type Salter et le traitement existent déjà. Cette question cible le risque pronostique et la raison du suivi.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=58">Collège, p. 58</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68">p. 68</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-365-1" data-item="365" data-rank="A">
+      <div class="card-meta">
+        <h2>Consignes de consultation urgente</h2>
+        <span class="card-rank">365 · Rang A</span>
+      </div>
+      <p class="question">Après la pose d’un plâtre ou d’une résine, quels signes faut-il expliquer au patient comme motifs de consultation immédiate ?</p>
+      <div class="answer" id="carte-365-1-verso">
+        <ul>
+          <li>Douleur croissante ou très localisée, gonflement important de la main ou du pied, engourdissement, perte de sensibilité ou changement de couleur des doigts ou des orteils.</li>
+          <li>Fièvre, odeur inhabituelle, tache ou écoulement sur la contention.</li>
+          <li>La douleur qui s’aggrave ou un trouble sensitif justifie une évaluation immédiate. Une impression de serrement attribuée à l’œdème ne doit pas retarder cette évaluation.</li>
+        </ul>
+        <p class="review-note">La fiche de conseils est déjà présente. La précision sur l’aggravation reste importante pour harmoniser le verso partagé des cartes de conseils.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=432">Collège, p. 432</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-365-2" data-item="365" data-rank="A">
+      <div class="card-meta">
+        <h2>Pouls distaux et syndrome des loges</h2>
+        <span class="card-rank">365 · Rang A</span>
+      </div>
+      <p class="question">Des pouls distaux sont palpables chez un patient très douloureux sous plâtre. Quels signes doivent faire suspecter un syndrome des loges ?</p>
+      <div class="answer" id="carte-365-2-verso">
+        <ul>
+          <li>Douleur disproportionnée et persistante malgré l’analgésie, majorée à l’étirement passif des muscles de la loge.</li>
+          <li>Loge tendue et douloureuse. Des paresthésies, une hypoesthésie ou un déficit moteur peuvent apparaître.</li>
+          <li>Les pouls distaux peuvent rester perceptibles. Leur abolition fait aussi rechercher une ischémie artérielle.</li>
+        </ul>
+        <p class="review-note">La note isolée répond seulement « oui » à la question sur les pouls. Le recto proposé replace cette réponse dans un raisonnement clinique.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=435">Collège, p. 435</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=436">p. 436</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-365-3" data-item="365" data-rank="B">
+      <div class="card-meta">
+        <h2>Ischémie sous contention</h2>
+        <span class="card-rank">365 · Rang B</span>
+      </div>
+      <p class="question">Un patient sous plâtre a une extrémité froide et pâle avec douleur importante. Quelles sont les premières étapes de prise en charge ?</p>
+      <div class="answer" id="carte-365-3-verso">
+        <ul>
+          <li>Suspecter une compression vasculaire. L’équipe libère immédiatement la contention et réévalue la perfusion, les pouls, la sensibilité et la motricité du membre.</li>
+          <li>La persistance des signes ischémiques après la libération impose un avis spécialisé urgent et la recherche d’une cause associée, comme un déplacement fracturaire ou une lésion artérielle.</li>
+        </ul>
+        <p class="review-note">La note existante traite la conduite générale. Cette proposition précise la réévaluation vasculaire après décompression.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=434">Collège, p. 434</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-365-4" data-item="365" data-rank="B">
+      <div class="card-meta">
+        <h2>Prise en charge du syndrome des loges aigu</h2>
+        <span class="card-rank">365 · Rang B</span>
+      </div>
+      <p class="question">Quelle est la conduite à tenir en cas de suspicion de syndrome des loges aigu sous contention ?</p>
+      <div class="answer" id="carte-365-4-verso">
+        <ul>
+          <li>Libérer immédiatement la contention circulaire et demander un avis orthopédique urgent.</li>
+          <li>Réévaluer sans délai la douleur, les loges et l’examen neurovasculaire. Une mesure de pression peut aider si l’examen est équivoque ou difficile.</li>
+          <li>Le diagnostic retenu impose une fasciotomie en urgence. Une mesure de pression ne doit pas différer la prise en charge d’un tableau clinique évident.</li>
+        </ul>
+        <p class="review-note">La mention d’un délai dans une note existante mérite d’être reformulée pour faire retenir l’urgence immédiate.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=435">Collège, p. 435–436</a>
+          <a href="https://www.boa.ac.uk/resource/boast-10-pdf.html">British Orthopaedic Association, 2025</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-365-5" data-item="365" data-rank="A">
+      <div class="card-meta">
+        <h2>Escarre ou infection sous plâtre</h2>
+        <span class="card-rank">365 · Rang A</span>
+      </div>
+      <p class="question">Une douleur focale sous plâtre s’accompagne d’une tache ou d’une odeur inhabituelle. Que recherche-t-on et que prévoit le Collège ?</p>
+      <div class="answer" id="carte-365-5-verso">
+        <ul>
+          <li>Rechercher une escarre de compression ou une infection cutanée. Un écoulement et de la fièvre renforcent la suspicion.</li>
+          <li>L’équipe retire le plâtre pour examiner la peau et la plaie, puis organise les soins adaptés. Si l’immobilisation doit se poursuivre, une contention bivalvée peut servir de relais.</li>
+        </ul>
+        <p class="review-note">Les notes actuelles décrivent surtout le fenêtrage. La conduite proposée correspond au passage sur une escarre déjà suspectée.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=436">Collège, p. 436</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-365-6" data-item="365" data-rank="A">
+      <div class="card-meta">
+        <h2>Prévention thromboembolique sous immobilisation</h2>
+        <span class="card-rank">365 · Rang A</span>
+      </div>
+      <p class="question">Chez un adulte ambulatoire traité sans chirurgie pour un traumatisme du membre inférieur, de quoi dépend la thromboprophylaxie sous immobilisation ?</p>
+      <div class="answer" id="carte-365-6-verso">
+        <ul>
+          <li>Évaluer le risque thromboembolique individuel à partir du traumatisme, du type d’immobilisation et des facteurs liés au patient. La décision tient aussi compte du risque hémorragique.</li>
+          <li>Dans l’essai CASTING, des adultes ainsi immobilisés, classés à faible risque par le score TRiP(cast), ont pu être pris en charge sans anticoagulation préventive.</li>
+        </ul>
+        <p class="review-note">La formulation générale de la 5e édition et la formulation systématique du verso actuel méritent une relecture dans ce contexte ambulatoire précis. Le recto est limité à la population étudiée.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=433">Collège, p. 433</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/38368901/">Essai CASTING, 2024</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-365-7" data-item="365" data-rank="B">
+      <div class="card-meta">
+        <h2>Suspicion de thrombose veineuse sous plâtre</h2>
+        <span class="card-rank">365 · Rang B</span>
+      </div>
+      <p class="question">Quel examen demander devant une suspicion de thrombose veineuse profonde sous contention, et quels symptômes font aussi craindre une embolie pulmonaire ?</p>
+      <div class="answer" id="carte-365-7-verso">
+        <ul>
+          <li>Libérer ou adapter la contention avec l’équipe pour examiner le membre et permettre un écho-Doppler veineux rapide.</li>
+          <li>Une dyspnée, une douleur thoracique ou une désaturation font craindre une embolie pulmonaire et justifient un bilan urgent.</li>
+        </ul>
+        <p class="review-note">Le retour au test d’imagerie rend le recto plus direct. Les détails d’anticoagulation curative feront l’objet d’une relecture distincte avec le référentiel vasculaire.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=433">Collège, p. 433</a>
+        </p>
+      </div>
+    </article>
+  </div>
+  <nav class="navigation" id="navigation" aria-label="Passer d’une carte à l’autre" hidden>
+    <button id="previous" type="button">Précédente</button>
+    <button id="reveal" type="button" aria-expanded="false">Afficher la réponse</button>
+    <button id="next" type="button">Suivante</button>
+  </nav>
+  <footer>
+    <a href="https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000048038973">Programme national</a>
+    · <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf">Collège d’orthopédie, 5e édition</a>
+  </footer>
+</main>
+<script>
+  const cardsContainer = document.querySelector('#cards');
+  const allCards = Array.from(cardsContainer.querySelectorAll('.card'));
+  const scope = document.querySelector('#scope');
+  const position = document.querySelector('#position');
+  const navigation = document.querySelector('#navigation');
+  const previous = document.querySelector('#previous');
+  const next = document.querySelector('#next');
+  const reveal = document.querySelector('#reveal');
+  const viewMode = document.querySelector('#view-mode');
+  let activeCards = allCards;
+  let index = 0;
+  let study = true;
+  let revealed = false;
+
+  function render() {
+    const current = activeCards[index];
+    cardsContainer.toggleAttribute('data-study', study);
+    for (const card of allCards) {
+      card.hidden = study ? card !== current : !activeCards.includes(card);
+      card.querySelector('.answer').hidden = study && (card !== current || !revealed);
+    }
+    position.textContent = study
+      ? 'Carte ' + (index + 1) + ' sur ' + activeCards.length + ' · Rang ' + current.dataset.rank
+      : activeCards.length + ' cartes';
+    navigation.hidden = !study;
+    previous.disabled = index === 0;
+    next.disabled = index === activeCards.length - 1;
+    reveal.textContent = revealed ? 'Revoir le recto' : 'Afficher la réponse';
+    reveal.setAttribute('aria-expanded', String(revealed));
+    reveal.setAttribute('aria-controls', current.id + '-verso');
+    viewMode.textContent = study ? 'Voir toutes les cartes' : 'Réviser une carte à la fois';
+  }
+
+  function move(offset) {
+    const destination = index + offset;
+    if (destination < 0 || destination >= activeCards.length) return;
+    index = destination;
+    revealed = false;
+    render();
+    position.scrollIntoView({block: 'nearest'});
+  }
+
+  scope.addEventListener('change', () => {
+    activeCards = scope.value === 'all' ? allCards : allCards.filter(card =>
+      card.dataset.item === scope.value
+    );
+    index = 0;
+    revealed = false;
+    render();
+  });
+  viewMode.addEventListener('click', () => {
+    study = !study;
+    revealed = false;
+    render();
+  });
+  reveal.addEventListener('click', () => {
+    revealed = !revealed;
+    render();
+  });
+  previous.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  document.querySelector('#toolbar').hidden = false;
+  position.hidden = false;
+  render();
+</script>
+</body>
+</html>
