@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Relecture des propositions de rang A et B pour les items 349 et 156 des EDN.">
+  <title>Orthopédie · Items 349 et 156 · Relecture EDN</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #162631;
+      --muted: #4b606d;
+      --accent: #205978;
+      --edge: #cbd9e1;
+      --surface: #fff;
+      --background: #f0f5f8;
+      font: 100%/1.6 system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; color: var(--ink); background: var(--background); }
+    main { max-width: 53rem; margin-inline: auto; padding: 2rem clamp(1rem, 4vw, 2.5rem) 2.5rem; }
+    h1 { margin: .15rem 0 .35rem; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.18; letter-spacing: -.025em; }
+    h2 { margin: 0; font-size: 1.1rem; line-height: 1.35; }
+    p { margin: 0; }
+    header { margin-bottom: 1.35rem; }
+    .context { color: var(--accent); font-weight: 720; }
+    .description, .position, .sources, .card-rank { color: var(--muted); }
+    .toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-bottom: 1rem; }
+    .select-field { display: grid; flex: 1 1 16rem; gap: .25rem; min-width: 0; }
+    label { color: var(--muted); font-weight: 650; }
+    button, select {
+      min-height: 2.75rem;
+      border: 1px solid var(--edge);
+      border-radius: .55rem;
+      padding: .5rem .85rem;
+      color: var(--ink);
+      background: var(--surface);
+      font: inherit;
+    }
+    select { width: 100%; }
+    button { cursor: pointer; }
+    button:disabled { color: #64737c; cursor: default; }
+    button:not(:disabled):hover { border-color: var(--accent); }
+    :focus-visible { outline: 3px solid #185a80; outline-offset: 3px; }
+    .cards { display: grid; gap: .8rem; }
+    .card { padding: clamp(1rem, 4vw, 1.8rem); border: 1px solid var(--edge); border-radius: .75rem; background: var(--surface); }
+    .card-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem .7rem; margin-bottom: .65rem; }
+    [data-study] .card-meta { display: none; }
+    .question { font-size: clamp(1.05rem, 2.6vw, 1.28rem); font-weight: 640; }
+    .answer { border-top: 1px solid var(--edge); margin-top: 1rem; padding-top: .9rem; }
+    .answer ul, .cloze-preview ul { padding-inline-start: 1.25rem; margin: 0; }
+    .answer li + li, .cloze-preview li + li { margin-top: .4rem; }
+    .cloze-preview { margin-top: .8rem; }
+    .cloze-mask, .cloze-answer { border-radius: .2rem; padding: .05rem .3rem; }
+    .cloze-mask { background: #e6eff4; color: #174763; font-weight: 650; }
+    .cloze-answer { background: #e6eff4; color: var(--ink); }
+    .review-note { margin-top: .9rem; color: var(--muted); font-size: .9rem; }
+    .sources { display: flex; flex-wrap: wrap; gap: .2rem .8rem; margin-top: .85rem; font-size: .9rem; }
+    a { color: var(--accent); text-underline-offset: .15em; }
+    .navigation { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+    .navigation button { flex: 1; }
+    #reveal { flex: 2; background: var(--accent); color: white; border-color: var(--accent); font-weight: 680; }
+    .position { margin-bottom: .45rem; font-variant-numeric: tabular-nums; }
+    footer { margin-top: 1.6rem; padding-top: .75rem; border-top: 1px solid var(--edge); color: var(--muted); font-size: .9rem; }
+    @media (max-width: 32rem) {
+      main { padding-top: 1.25rem; }
+      #view-mode { width: 100%; }
+      .navigation button { padding-inline: .5rem; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="context">EDN 2027 · Orthopédie</p>
+    <h1>Items 349 et 156</h1>
+    <p class="description">18 propositions de rang A et B à valider.</p>
+  </header>
+  <div class="toolbar" id="toolbar" hidden>
+    <div class="select-field">
+      <label for="scope">Cartes à relire</label>
+      <select id="scope">
+        <option value="all">Les deux items</option>
+        <option value="349">349 · Infections aiguës des parties molles</option>
+        <option value="156">156 · Infections ostéoarticulaires</option>
+      </select>
+    </div>
+    <button id="view-mode" type="button">Voir toutes les cartes</button>
+  </div>
+  <p class="position" id="position" aria-live="polite" hidden></p>
+  <div class="cards" id="cards">
+    <article class="card" id="carte-349-1" data-item="349" data-rank="A">
+      <div class="card-meta">
+        <h2>Bactérie la plus souvent isolée</h2>
+        <span class="card-rank">349 · Rang A</span>
+      </div>
+      <p class="question">Quelle bactérie est la plus souvent isolée dans les infections aiguës des parties molles décrites dans l’item 349 ?</p>
+      <div class="answer" id="carte-349-1-verso">
+        <p><em>Staphylococcus aureus</em> (staphylocoque doré).</p>
+        <p class="review-note">Le Collège indique environ 60 % dans ce chapitre. Le rappel vise le germe dominant et le chiffre reste attribué à cette édition.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=256">Collège, p. 256</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-349-2" data-item="349" data-rank="A">
+      <div class="card-meta">
+        <h2>Reconnaître un abcès sous-cutané</h2>
+        <span class="card-rank">349 · Rang A</span>
+      </div>
+      <p class="question">Quel signe local suggère qu’une infection sous-cutanée s’est collectée en abcès ?</p>
+      <div class="answer" id="carte-349-2-verso">
+        <p>Une zone fluctuante au centre de la tuméfaction inflammatoire évoque une collection de pus. À la main, la collection peut aussi se former dans une loge profonde.</p>
+        <p class="review-note">La question actuelle mêle reconnaissance, topographie et bilan du panaris. Le recto proposé isole le signe clinique.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=254">Collège, p. 253–254</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-349-3" data-item="349" data-rank="A">
+      <div class="card-meta">
+        <h2>Radiographie en cas de panaris compliqué</h2>
+        <span class="card-rank">349 · Rang A</span>
+      </div>
+      <p class="question">Le diagnostic de panaris est clinique. Que recherche la radiographie lorsqu’un corps étranger ou une extension osseuse ou articulaire est suspecté ?</p>
+      <div class="answer" id="carte-349-3-verso">
+        <p>Des clichés du doigt de face et de profil recherchent un corps étranger radio-opaque et des signes d’ostéite ou d’atteinte articulaire. Le Collège recommande aussi une radiographie avant un geste chirurgical, notamment pour rechercher une atteinte osseuse.</p>
+        <p class="review-note">L’examen complète le bilan d’une complication ou d’une porte d’entrée.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=261">Collège, p. 261 et tableau p. 269</a>
+          <a href="https://www.ameli.fr/assure/sante/themes/panaris/traitement">Assurance Maladie, diagnostic clinique</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-349-4" data-item="349" data-rank="A">
+      <div class="card-meta">
+        <h2>Panaris inflammatoire ou collecté</h2>
+        <span class="card-rank">349 · Rang A</span>
+      </div>
+      <p class="question">Comment distinguer la prise en charge d’un panaris périunguéal inflammatoire de celle d’un panaris collecté ?</p>
+      <div class="answer" id="carte-349-4-verso">
+        <ul>
+          <li>Au stade inflammatoire, soins antiseptiques locaux et surveillance rapprochée. Les symptômes doivent commencer à régresser en 48 heures.</li>
+          <li>Une collection ou l’absence d’amélioration à 48 heures justifie une orientation chirurgicale. Des signes d’extension imposent une réévaluation plus rapide.</li>
+          <li>L’antibiothérapie se discute selon le terrain, la récidive et les signes de diffusion. La collection requiert une prise en charge locale adaptée à son stade.</li>
+        </ul>
+        <p class="review-note">Le chapitre distingue le panaris périunguéal de l’abcès cutané sous-cutané. Dans la note actuelle, ces deux réponses partagent le même verso.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=264">Collège, p. 263–265</a>
+          <a href="https://www.ameli.fr/assure/sante/themes/panaris/traitement">Assurance Maladie, panaris</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-349-5" data-item="349" data-rank="A">
+      <div class="card-meta">
+        <h2>Prise en charge d’un abcès cutané selon la HAS</h2>
+        <span class="card-rank">349 · Rang A</span>
+      </div>
+      <p class="question">Que recommande la HAS pour le prélèvement et le traitement d’un abcès cutané ?</p>
+      <div class="answer" id="carte-349-5-verso">
+        <ul>
+          <li>Prélever le pus pour analyse bactériologique et évacuer la collection par incision-drainage.</li>
+          <li>Associer une antibiothérapie de première intention de cinq jours selon la fiche HAS sur les abcès cutanés.</li>
+        </ul>
+        <p class="review-note">Le verso actuel qualifie l’antibiothérapie de rare. La fiche HAS sur l’abcès cutané prévoit une antibiothérapie associée, comme le chapitre du Collège pour l’abcès sous-cutané. La proposition garde le panaris périunguéal dans sa carte dédiée.</p>
+        <p class="sources">
+          <a href="https://www.has-sante.fr/jcms/p_3282441">HAS, abcès cutanés</a>
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=266">Collège, p. 266</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-349-6" data-item="349" data-rank="A">
+      <div class="card-meta">
+        <h2>Signes de Kanavel</h2>
+        <span class="card-rank">349 · Rang A</span>
+      </div>
+      <p class="question">Quels sont les quatre signes de Kanavel à rechercher devant une suspicion de phlegmon de la gaine des fléchisseurs ?</p>
+      <div class="cloze-preview" hidden>
+        <p><span class="cloze-mask">Masque 1</span></p>
+      </div>
+      <div class="answer" id="carte-349-6-verso">
+        <p><mark class="cloze-answer" data-mask="1">Œdème fusiforme du doigt, douleur à la palpation le long de la gaine, attitude en flexion et douleur à l’extension passive.</mark></p>
+        <p class="review-note">Le flessum est inconstant. Il peut aussi disparaître si une nécrose entraîne la rupture du tendon. Cette nuance mérite de figurer sous le texte à trous et sur le verso de la carte de diagnostic.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=255">Collège, p. 255–256</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/28720000/">Étude clinique sur les signes de Kanavel</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-349-7" data-item="349" data-rank="A">
+      <div class="card-meta">
+        <h2>Critères de gravité et hospitalisation</h2>
+        <span class="card-rank">349 · Rang A</span>
+      </div>
+      <p class="question">Quels éléments font orienter rapidement à l’hôpital une infection de la main ?</p>
+      <div class="answer" id="carte-349-7-verso">
+        <ul>
+          <li>Signes généraux liés à l’infection, en particulier fièvre avec altération de l’état général ou signes de sepsis.</li>
+          <li>Diffusion rapide, lymphangite, inflammation qui s’étend à la main ou exposition d’un tendon, d’un os ou d’une articulation.</li>
+          <li>Terrain à risque, notamment immunodépression ou comorbidité susceptible de se décompenser. Une atteinte profonde, comme un phlegmon ou une arthrite, impose un avis spécialisé urgent.</li>
+        </ul>
+        <p class="review-note">Un panaris collecté simple peut relever de la chirurgie ambulatoire. Le recto distingue l’urgence d’un avis chirurgical et la décision d’hospitaliser.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=263">Collège, p. 263–264</a>
+          <a href="https://www.ameli.fr/assure/sante/themes/panaris/traitement">Assurance Maladie, panaris collecté</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-349-8" data-item="349" data-rank="A">
+      <div class="card-meta">
+        <h2>Urgence d’un phlegmon des gaines</h2>
+        <span class="card-rank">349 · Rang A</span>
+      </div>
+      <p class="question">Quelle est la conduite à tenir en cas de phlegmon de la gaine des fléchisseurs ?</p>
+      <div class="answer" id="carte-349-8-verso">
+        <ul>
+          <li>Adresser en urgence en chirurgie de la main. Le retard menace la fonction du doigt.</li>
+          <li>Le traitement associe prélèvements profonds, lavage et excision des tissus infectés ou nécrotiques selon le stade. L’équipe instaure une antibiothérapie probabiliste, l’adapte aux prélèvements et organise la mobilisation des doigts après le traitement.</li>
+        </ul>
+        <p class="review-note">Le verso actuel fixe une durée de cinq à sept jours. La 5e édition la fait dépendre du germe, de l’étendue de l’atteinte et du terrain.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=266">Collège, p. 266–268</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-349-9" data-item="349" data-rank="A">
+      <div class="card-meta">
+        <h2>Stades du phlegmon des gaines au bloc</h2>
+        <span class="card-rank">349 · Rang A</span>
+      </div>
+      <p class="question">Quels éléments peropératoires distinguent les stades I, II et III du phlegmon de la gaine des fléchisseurs ?</p>
+      <div class="cloze-preview" hidden>
+        <ul>
+          <li>Stade I. <span class="cloze-mask">Masque 1</span></li>
+          <li>Stade II. <span class="cloze-mask">Masque 1</span></li>
+          <li>Stade III. <span class="cloze-mask">Masque 1</span></li>
+        </ul>
+      </div>
+      <div class="answer" id="carte-349-9-verso">
+        <ul>
+          <li>Stade I. <mark class="cloze-answer" data-mask="1">Liquide clair ou louche, synoviale inflammatoire et tendon intact.</mark></li>
+          <li>Stade II. <mark class="cloze-answer" data-mask="1">Liquide trouble ou purulent, synoviale atteinte et tendon intact.</mark></li>
+          <li>Stade III. <mark class="cloze-answer" data-mask="1">Nécrose du tendon, parfois avec rupture.</mark></li>
+        </ul>
+        <p class="review-note">La carte actuelle numérote I les deux premiers stades. Le stade se classe au bloc à partir du liquide, de la synoviale et du tendon.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=267">Collège, p. 267–269</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-349-10" data-item="349" data-rank="B">
+      <div class="card-meta">
+        <h2>Plaie au dos d’une métacarpophalangienne après coup de poing</h2>
+        <span class="card-rank">349 · Rang B</span>
+      </div>
+      <p class="question">Après un coup de poing dans la bouche, que craindre devant une petite plaie au dos d’une articulation métacarpophalangienne et quel bilan demander ?</p>
+      <div class="cloze-preview" hidden>
+        <ul>
+          <li>Suspecter d’emblée <span class="cloze-mask">Masque 1</span> avec risque d’arthrite par inoculation. Le risque infectieux est polymicrobien du fait de la flore buccale.</li>
+          <li>Demander <span class="cloze-mask">Masque 2</span> pour rechercher une lésion osseuse ou un fragment dentaire et orienter en urgence vers la chirurgie de la main.</li>
+        </ul>
+      </div>
+      <div class="answer" id="carte-349-10-verso">
+        <ul>
+          <li>Suspecter d’emblée <mark class="cloze-answer" data-mask="1">une plaie articulaire</mark> avec risque d’arthrite par inoculation. Le risque infectieux est polymicrobien du fait de la flore buccale.</li>
+          <li>Demander <mark class="cloze-answer" data-mask="2">des radiographies</mark> pour rechercher une lésion osseuse ou un fragment dentaire et orienter en urgence vers la chirurgie de la main.</li>
+        </ul>
+        <p class="review-note">Le verso actuel insiste sur le seuil des 24 heures. Le Collège recommande de considérer dès l’évaluation initiale cette plaie comme potentiellement articulaire. Le masque existant peut garder les deux réponses « plaie articulaire » et « radiographies ».</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=258">Collège, p. 258, fig. 10</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-156-1" data-item="156" data-rank="A">
+      <div class="card-meta">
+        <h2>Ponction devant une suspicion d’arthrite septique</h2>
+        <span class="card-rank">156 · Rang A</span>
+      </div>
+      <p class="question">Une monoarthrite aiguë fait suspecter une infection. Quels prélèvements demander d’emblée chez l’adulte ?</p>
+      <div class="answer" id="carte-156-1-verso">
+        <ul>
+          <li>Ponction articulaire en urgence et hémocultures. Si l’articulation est profonde, guider la ponction par imagerie selon le site.</li>
+          <li>Sur le liquide articulaire, demander un examen direct et une culture, une numération avec formule leucocytaire et la recherche de cristaux.</li>
+        </ul>
+        <p class="review-note">La note cite déjà la ponction et les hémocultures. La proposition précise les analyses du liquide synovial.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=150">Collège, p. 150</a>
+          <a href="https://recospilf.infectiologie.com/pathologie/osteo-articulaires/arthrite/">SPILF, arthrite</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-156-2" data-item="156" data-rank="A">
+      <div class="card-meta">
+        <h2>Interprétation du liquide articulaire</h2>
+        <span class="card-rank">156 · Rang A</span>
+      </div>
+      <p class="question">Des cristaux sont présents dans le liquide articulaire d’un adulte. Peut-on écarter une arthrite septique sur ce résultat ou sur la seule numération ?</p>
+      <div class="answer" id="carte-156-2-verso">
+        <ul>
+          <li>Une arthrite septique et une arthrite microcristalline peuvent coexister. La culture reste nécessaire si une infection est suspectée.</li>
+          <li>Plus de 50 000 leucocytes/mm³ renforcent la suspicion. Une numération inférieure à ce seuil laisse le diagnostic possible.</li>
+        </ul>
+        <p class="review-note">Le tableau actuel présente les cristaux comme absents en cas d’arthrite septique. La proposition ajoute le recouvrement des tableaux et explicite le rôle d’orientation du seuil.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=150">Collège, p. 150</a>
+          <a href="https://jbji.copernicus.org/articles/8/29/2023/index.html">Recommandations SANJO, interprétation du liquide synovial</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-156-3" data-item="156" data-rank="B">
+      <div class="card-meta">
+        <h2>Moment de début de l’antibiothérapie dans l’arthrite septique</h2>
+        <span class="card-rank">156 · Rang B</span>
+      </div>
+      <p class="question">Chez l’adulte, quand débuter l’antibiothérapie d’une arthrite septique suspectée sur articulation native ?</p>
+      <div class="answer" id="carte-156-3-verso">
+        <ul>
+          <li>Faire la ponction et les hémocultures avant les antibiotiques quand l’état clinique le permet.</li>
+          <li>Après prélèvements, débuter rapidement si le liquide est franchement purulent avec un tableau compatible ou si un premier résultat microbiologique est positif. Adapter ensuite au germe identifié.</li>
+          <li>En cas de sepsis ou de choc septique, débuter l’antibiothérapie en urgence. Prélever les hémocultures d’emblée si cela ne retarde pas le traitement, sans attendre la ponction articulaire.</li>
+        </ul>
+        <p class="review-note">La carte récapitulative actuelle indique un traitement immédiat après prélèvements pour tous les tableaux. Ce recto sert à relire la ligne sur l’arthrite du tableau existant. La fiche de la SPILF précise les situations où le traitement commence avant l’identification du germe.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=151">Collège, p. 151</a>
+          <a href="https://recospilf.infectiologie.com/pathologie/osteo-articulaires/arthrite/">SPILF, arthrite</a>
+          <a href="https://www.has-sante.fr/jcms/p_3587144/fr/prise-en-charge-du-sepsis-du-nouveau-ne-de-l-enfant-et-de-l-adulte-recommandations-pour-un-parcours-de-soins-integre">HAS, sepsis</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-156-4" data-item="156" data-rank="B">
+      <div class="card-meta">
+        <h2>IRM devant une suspicion de spondylodiscite</h2>
+        <span class="card-rank">156 · Rang B</span>
+      </div>
+      <p class="question">Quel examen d’imagerie demander devant une suspicion de spondylodiscite infectieuse chez l’adulte, hors période postopératoire précoce ? Quel signe en accélère la réalisation ?</p>
+      <div class="answer" id="carte-156-4-verso">
+        <ul>
+          <li>Demander une IRM du rachis entier, avec des acquisitions centrées sur le niveau suspect. Elle recherche notamment un abcès et une compression neurologique.</li>
+          <li>En cas de complication neurologique, réaliser l’IRM en urgence. En son absence, la SPILF recommande une IRM dans les 72 heures.</li>
+        </ul>
+        <p class="review-note">La proposition précise l’étendue de l’IRM et les délais retenus par la SPILF.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=150">Collège, p. 150</a>
+          <a href="https://recospilf.infectiologie.com/pathologie/osteo-articulaires/disco-vertebrale/">SPILF, infections disco-vertébrales</a>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/36690329/">SPILF, recommandations complètes</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-156-5" data-item="156" data-rank="B">
+      <div class="card-meta">
+        <h2>Documentation microbiologique de la spondylodiscite</h2>
+        <span class="card-rank">156 · Rang B</span>
+      </div>
+      <p class="question">Chez l’adulte stable avec suspicion de spondylodiscite, quels prélèvements réalisent le diagnostic microbiologique ?</p>
+      <div class="answer" id="carte-156-5-verso">
+        <ul>
+          <li>Prélever au moins deux paires d’hémocultures avant l’antibiothérapie, même en l’absence de fièvre.</li>
+          <li>Si elles restent négatives et que la suspicion persiste, documenter par ponction-biopsie disco-vertébrale ou par ponction d’une collection accessible, selon avis spécialisé.</li>
+        </ul>
+        <p class="review-note">La proposition fixe l’ordre des prélèvements et précise que l’apyrexie ne dispense pas des hémocultures. Un sepsis ou une complication neurologique relève d’une prise en charge urgente.</p>
+        <p class="sources">
+          <a href="https://recospilf.infectiologie.com/pathologie/osteo-articulaires/disco-vertebrale/">SPILF, infections disco-vertébrales</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-156-6" data-item="156" data-rank="B">
+      <div class="card-meta">
+        <h2>Corset dans la spondylodiscite thoracique ou lombaire</h2>
+        <span class="card-rank">156 · Rang B</span>
+      </div>
+      <p class="question">Quelle est la place du corset dans une spondylodiscite thoracique ou lombaire, après évaluation spécialisée de la stabilité ?</p>
+      <div class="answer" id="carte-156-6-verso">
+        <ul>
+          <li>Si le rachis est stable, la SPILF recommande une mobilisation adaptée à la douleur, sans port systématique du corset.</li>
+          <li>Un corset peut faciliter les transferts ou la rééducation si la douleur les limite.</li>
+        </ul>
+        <p class="review-note">Le Collège évoque un corset dans la plupart des cas. Le recto cible la situation précise d’une atteinte thoracique ou lombaire stable, pour laquelle la SPILF nuance cette approche.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=151">Collège, p. 151</a>
+          <a href="https://recospilf.infectiologie.com/pathologie/osteo-articulaires/disco-vertebrale/">SPILF, traitements adjuvants</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-156-7" data-item="156" data-rank="B">
+      <div class="card-meta">
+        <h2>Examens devant une suspicion d’ostéite du pied diabétique</h2>
+        <span class="card-rank">156 · Rang B</span>
+      </div>
+      <p class="question">Une plaie du pied diabétique fait suspecter une ostéite. Quels examens d’imagerie et quel prélèvement orientent la prise en charge spécialisée ?</p>
+      <div class="answer" id="carte-156-7-verso">
+        <ul>
+          <li>Commencer par une radiographie standard. Une radiographie initiale normale laisse une ostéite possible. Si le doute persiste, l’IRM peut préciser l’atteinte osseuse et son extension.</li>
+          <li>La biopsie osseuse est le prélèvement microbiologique de référence. Un écouvillon superficiel peut refléter la colonisation de la plaie.</li>
+        </ul>
+        <p class="review-note">La HAS demande d’adresser rapidement le patient vers une équipe spécialisée. Les examens peuvent être réalisés après l’orientation.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=152">Collège, p. 152</a>
+          <a href="https://recospilf.infectiologie.com/pathologie/osteo-articulaires/pied-diabetique/">SPILF, pied diabétique</a>
+          <a href="https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf#page=54">HAS, parcours diabète de type 2, section 6.2.5</a>
+        </p>
+      </div>
+    </article>
+    <article class="card" id="carte-156-8" data-item="156" data-rank="B">
+      <div class="card-meta">
+        <h2>Durée du traitement d’une ostéite du pied diabétique</h2>
+        <span class="card-rank">156 · Rang B</span>
+      </div>
+      <p class="question">Selon la SPILF, en quoi l’étendue de la résection osseuse change-t-elle la durée d’antibiothérapie d’une ostéite du pied diabétique ?</p>
+      <div class="answer" id="carte-156-8-verso">
+        <ul>
+          <li>Six semaines pour une ostéite traitée sans résection osseuse.</li>
+          <li>Trois semaines après résection partielle si la culture de la marge osseuse est positive.</li>
+          <li>Cinq jours après amputation complète de la zone infectée si aucun signe d’infection des parties molles ne persiste.</li>
+        </ul>
+        <p class="review-note">La note actuelle mentionne déjà six semaines et le traitement court après exérèse complète. La proposition ajoute le cas d’une marge osseuse positive. Le Collège donne une fourchette plus large.</p>
+        <p class="sources">
+          <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=152">Collège, p. 152</a>
+          <a href="https://recospilf.infectiologie.com/pathologie/osteo-articulaires/pied-diabetique/">SPILF, pied diabétique, durée d’antibiothérapie</a>
+        </p>
+      </div>
+    </article>
+  </div>
+  <nav class="navigation" id="navigation" aria-label="Passer d’une carte à l’autre" hidden>
+    <button id="previous" type="button">Précédente</button>
+    <button id="reveal" type="button" aria-expanded="false">Afficher la réponse</button>
+    <button id="next" type="button">Suivante</button>
+  </nav>
+  <footer>
+    <a href="https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000048038973">Programme national</a>
+    · <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf">Collège d’orthopédie, 5e édition</a>
+  </footer>
+</main>
+<script>
+  const cardsContainer = document.querySelector('#cards');
+  const allCards = Array.from(cardsContainer.querySelectorAll('.card'));
+  const scope = document.querySelector('#scope');
+  const position = document.querySelector('#position');
+  const navigation = document.querySelector('#navigation');
+  const previous = document.querySelector('#previous');
+  const next = document.querySelector('#next');
+  const reveal = document.querySelector('#reveal');
+  const viewMode = document.querySelector('#view-mode');
+  let activeCards = allCards;
+  let index = 0;
+  let study = true;
+  let revealed = false;
+
+  function render() {
+    const current = activeCards[index];
+    cardsContainer.toggleAttribute('data-study', study);
+    for (const card of allCards) {
+      card.hidden = study ? card !== current : !activeCards.includes(card);
+      card.querySelector('.answer').hidden = study && (card !== current || !revealed);
+      const clozePreview = card.querySelector('.cloze-preview');
+      if (clozePreview) clozePreview.hidden = !study || card !== current || revealed;
+    }
+    position.textContent = study
+      ? 'Carte ' + (index + 1) + ' sur ' + activeCards.length + ' · Rang ' + current.dataset.rank
+      : activeCards.length + ' cartes';
+    navigation.hidden = !study;
+    previous.disabled = index === 0;
+    next.disabled = index === activeCards.length - 1;
+    reveal.textContent = revealed ? 'Revoir le recto' : 'Afficher la réponse';
+    reveal.setAttribute('aria-expanded', String(revealed));
+    reveal.setAttribute('aria-controls', current.id + '-verso');
+    viewMode.textContent = study ? 'Voir toutes les cartes' : 'Réviser une carte à la fois';
+  }
+
+  function move(offset) {
+    const destination = index + offset;
+    if (destination < 0 || destination >= activeCards.length) return;
+    index = destination;
+    revealed = false;
+    render();
+    position.scrollIntoView({block: 'nearest'});
+  }
+
+  scope.addEventListener('change', () => {
+    activeCards = scope.value === 'all' ? allCards : allCards.filter(card =>
+      card.dataset.item === scope.value
+    );
+    index = 0;
+    revealed = false;
+    render();
+  });
+  viewMode.addEventListener('click', () => {
+    study = !study;
+    revealed = false;
+    render();
+  });
+  reveal.addEventListener('click', () => {
+    revealed = !revealed;
+    render();
+  });
+  previous.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  document.querySelector('#toolbar').hidden = false;
+  position.hidden = false;
+  render();
+</script>
+</body>
+</html>
