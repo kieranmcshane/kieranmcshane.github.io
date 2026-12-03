@@ -104,7 +104,9 @@
     "alt": "En convention radiologique, le côté droit du patient est à gauche. Le fragment se situe derrière et à droite du disque.",
     "label": "Schéma original pour repérer le côté de la hernie.",
     "credit": "Collège, 5e éd., figure 4, p. 128",
-    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=128"
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=128",
+    "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=128",
+    "referenceLabel": "Ouvrir l’IRM du Collège · fig. 4, p. 128"
   },
   "334-C051": {
     "title": "Ce que le cliché montre au foyer de fracture",
@@ -194,5 +196,10 @@
     "label": "Schéma original du mécanisme du syndrome des loges.",
     "credit": "Collège, 5e éd., p. 435",
     "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=435"
+  },
+  "156-046": {
+    "title": "Photographie clinique du gros orteil",
+    "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=153",
+    "referenceLabel": "Ouvrir la photographie du Collège · fig. 6, p. 153"
   }
 }

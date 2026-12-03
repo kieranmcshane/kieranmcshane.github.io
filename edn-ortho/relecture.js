@@ -193,7 +193,8 @@ function showCard({ updateUrl = false, focus = false } = {}) {
     paragraph.textContent = line;
     return paragraph;
   }));
-  const illustrations = card.illustration ? [...(card.illustration.examples ?? []), card.illustration] : [];
+  const illustrations = [...(card.illustration?.examples ?? [])];
+  if (card.illustration?.file) illustrations.push(card.illustration);
   studyFigures.replaceChildren(...illustrations.map(renderIllustration));
   setAnswer(false);
   showReview(card);
