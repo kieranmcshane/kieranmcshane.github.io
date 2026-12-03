@@ -28,7 +28,9 @@
     "alt": "À gauche, le talus est en regard du tibia. À droite, il est déplacé vers l’arrière.",
     "label": "Schéma original. Les clichés de référence sont dans la figure du Collège.",
     "credit": "Collège, 5e éd., figure 8, p. 365",
-    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=365"
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=365",
+    "reference": "../edn-361/#proposition-18-base-5",
+    "referenceLabel": "Ouvrir la radiographie avec son masque"
   },
   "carte-femur-4": {
     "title": "Bassin de face",

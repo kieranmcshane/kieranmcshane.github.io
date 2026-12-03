@@ -23,6 +23,7 @@ let reviewRevision;
 let allCards = [];
 let matching = [];
 let position = 0;
+let linkedItems = [];
 
 const searchable = (text) => text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 const fragment = (card) => "#" + encodeURIComponent(card.id);
@@ -231,11 +232,11 @@ function showIndex() {
 }
 
 function applyFilters({ selected, updateUrl = false } = {}) {
-  const item = itemSelect.value;
+  const items = itemSelect.value.split(",").filter(Boolean);
   const rank = rankSelect.value;
   const terms = searchable(query.value).trim().split(/\s+/).filter(Boolean);
   matching = allCards.filter((card) =>
-    (!item || card.item === item) &&
+    (!items.length || items.includes(card.item)) &&
     (!rank || card.rank === rank) &&
     terms.every((term) => card.searchText.includes(term))
   );
@@ -247,7 +248,8 @@ function applyFilters({ selected, updateUrl = false } = {}) {
 
 function openFragment() {
   const card = allCards.find((entry) => fragment(entry) === location.hash);
-  itemSelect.value = card?.item ?? "364";
+  const useLinkedItems = linkedItems.length && (!card || linkedItems.includes(card.item));
+  itemSelect.value = useLinkedItems ? linkedItems.join(",") : card?.item ?? "364";
   rankSelect.value = "";
   query.value = "";
   applyFilters({ selected: card?.id });
@@ -275,6 +277,16 @@ async function start() {
       for (const card of cards) {
         const searchText = searchable([card.id, title, card.front, ...card.back].join(" "));
         allCards.push({ ...card, item, title, searchText, illustration: illustrations[card.id] });
+      }
+    }
+    const requestedItems = new URLSearchParams(location.search).get("items")?.split(",") ?? [];
+    const itemCounts = new Map(items.map(({ item, cards }) => [item, cards.length]));
+    if (requestedItems.length && requestedItems.every((item) => itemCounts.has(item))) {
+      linkedItems = [...new Set(requestedItems)];
+      if (linkedItems.length > 1) {
+        const count = linkedItems.reduce((sum, item) => sum + itemCounts.get(item), 0);
+        const label = new Intl.ListFormat("fr").format(linkedItems);
+        itemSelect.add(new Option(`Items ${label} (${count})`, linkedItems.join(",")), 1);
       }
     }
     openFragment();

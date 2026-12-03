@@ -110,9 +110,14 @@
   }
   @media print { .view-switch, .study-controls { display: none !important; } }
 </style>
+
+<script>
+  if (!location.hash) location.replace("../edn-ortho/?items=361");
+</script>
 </head>
 <body>
 <main>
+  <p><a href="../edn-ortho/?items=361">Ouvrir le brouillon complet de l’item 361</a></p>
 <header>
   <p class="context">EDN 2027 · Item 361</p>
   <h1>Lésions périarticulaires et ligamentaires</h1>
@@ -1284,7 +1289,7 @@
   const targetMask = document.querySelector('#masque-cible');
   const maskAnswer = document.querySelector('#verso-masque');
   let study = true;
-  let cardIndex = 0;
+  let cardIndex = Math.max(0, allCards.findIndex((card) => "#" + card.id === location.hash));
   let answerShown = false;
 
   function setMaskRevealed(reveal) {

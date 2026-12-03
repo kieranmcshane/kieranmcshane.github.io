@@ -66,9 +66,14 @@
       .navigation button { padding-inline: .5rem; }
     }
   </style>
+
+<script>
+  if (!location.hash) location.replace("../edn-ortho/?items=364,365");
+</script>
 </head>
 <body>
 <main>
+  <p><a href="../edn-ortho/?items=364,365">Ouvrir le brouillon complet des deux items</a></p>
   <header>
     <p class="context">EDN 2027 · Orthopédie</p>
     <h1>Items 364 et 365</h1>
@@ -342,7 +347,7 @@
   const reveal = document.querySelector('#reveal');
   const viewMode = document.querySelector('#view-mode');
   let activeCards = allCards;
-  let index = 0;
+  let index = Math.max(0, allCards.findIndex((card) => "#" + card.id === location.hash));
   let study = true;
   let revealed = false;
 
