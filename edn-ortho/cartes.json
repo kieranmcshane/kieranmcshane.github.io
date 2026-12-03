@@ -1382,6 +1382,80 @@
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=48"
           }
         ]
+      },
+      {
+        "id": "54-054",
+        "rank": "A",
+        "front": "En cas de boiterie fébrile, comment le siège de la douleur oriente-t-il le diagnostic ?",
+        "back": [
+          "Une douleur provoquée par la mobilisation d’une articulation oriente vers une arthrite septique. Une douleur osseuse focale à la palpation fait évoquer une ostéomyélite.",
+          "Une douleur ou une raideur du rachis, ou un refus de s’asseoir chez le petit enfant, fait évoquer une spondylodiscite."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 37",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=37"
+          },
+          {
+            "label": "Collège, 5e édition, p. 39",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=39"
+          },
+          {
+            "label": "Collège, 5e édition, p. 42",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=42"
+          },
+          {
+            "label": "Collège, 5e édition, p. 43",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=43"
+          }
+        ]
+      },
+      {
+        "id": "54-055",
+        "rank": "B",
+        "front": "Quels signes radiographiques rechercher devant une épiphysiolyse fémorale supérieure stable ?",
+        "back": [
+          "De face, la physe peut être élargie ou irrégulière et l’épiphyse paraître moins haute. Quand le glissement est plus marqué, la ligne de Klein, tangente au bord supérieur du col, ne croise plus le pôle supérieur de l’épiphyse.",
+          "Le bassin de face peut paraître normal au début. Le profil de Lauenstein montre la bascule postérieure de l’épiphyse."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 49",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=49"
+          },
+          {
+            "label": "Collège, 5e édition, p. 50",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=50"
+          }
+        ]
+      },
+      {
+        "id": "54-056",
+        "rank": "B",
+        "front": "Quels signes radiographiques précoces évoquent une maladie de Legg-Calvé-Perthes ?",
+        "back": [
+          "Une diminution de hauteur ou un aplatissement du noyau épiphysaire fémoral supérieur, parfois une image en coup d’ongle sous-chondrale. Ces signes peuvent être discrets au début."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 47",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=47"
+          }
+        ]
+      },
+      {
+        "id": "54-057",
+        "rank": "B",
+        "front": "Quel signe peut révéler au contrôle une fracture sous-périostée du tibia passée inaperçue chez le tout-petit ?",
+        "back": [
+          "Un cal osseux peut devenir visible vers le quinzième jour. Le trait initial est souvent très fin, oblique ou spiroïde."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 46",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=46"
+          }
+        ]
       }
     ]
   },

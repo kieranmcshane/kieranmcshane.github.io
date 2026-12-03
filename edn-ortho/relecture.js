@@ -49,13 +49,18 @@ function sourceLink(source) {
   return li;
 }
 
-// This additive release keeps the previous storage keys for unchanged cards.
-const addedReviewCards = new Set(["364-067", "364-068", "364-069", "364-070", "365-51"]);
+// An additive release keeps the storage keys of the cards it carries forward.
+const additiveReviewReleases = [
+  { revision: "73075adc19db358c", additions: [] },
+  { revision: "b81b100915c77853", additions: ["364-067", "364-068", "364-069", "364-070", "365-51"] },
+  { revision: "cc2b35e40fd7e810", additions: ["54-054", "54-055", "54-056", "54-057"] },
+];
 
 function reviewKey(card) {
-  const revision = reviewRevision === "b81b100915c77853" && !addedReviewCards.has(card.id)
-    ? "73075adc19db358c"
-    : reviewRevision;
+  const releaseIndex = additiveReviewReleases.findIndex((release) => release.revision === reviewRevision);
+  const previous = additiveReviewReleases.slice(1, releaseIndex + 1)
+    .find((release) => release.additions.includes(card.id));
+  const revision = releaseIndex < 0 ? reviewRevision : previous?.revision ?? additiveReviewReleases[0].revision;
   return `edn-ortho-feedback:${revision}:${card.id}`;
 }
 
