@@ -115,6 +115,90 @@
       }
     ]
   },
+  "364-044": {
+    "title": "Examen moteur de la main",
+    "file": "figures/364-examen-neurologique.jpg",
+    "side": "front",
+    "alt": "A, pince pouce-index. B, doigts écartés puis rapprochés. C, poignet en extension.",
+    "label": "Associe les gestes A, B et C aux trois nerfs.",
+    "credit": "Photographies de Grégoire Benoist, séquence de B. Dohin · Collège, 5e éd., p. 64, fig. 12",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=64"
+  },
+  "364-046": {
+    "title": "Condyle latéral du coude",
+    "file": "figures/364-condyle-lateral.png",
+    "side": "front",
+    "alt": "Radiographies de face et de profil du coude de l’enfant.",
+    "label": "Suis le trait par rapport à la physe et à la surface articulaire.",
+    "credit": "Collège, 5e éd., p. 65, fig. 14",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=65",
+    "examples": [
+      {
+        "file": "figures/364-condyle-lateral.png",
+        "side": "back",
+        "alt": "Exemple de fracture du condyle latéral, de type Salter IV.",
+        "label": "Sur ce cas, le trait passe par la métaphyse, la physe et l’épiphyse. C’est un type IV.",
+        "credit": "Collège, 5e éd., p. 65, fig. 14",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=65"
+      }
+    ]
+  },
+  "364-053": {
+    "title": "Trajets d’une fracture triplane",
+    "file": "figures/364-triplane-traits.png",
+    "side": "front",
+    "alt": "Schémas du tibia distal dans deux plans et vue tridimensionnelle des fragments.",
+    "label": "Repère les trois niveaux traversés par le trait.",
+    "credit": "Collège, 5e éd., p. 69, fig. 22",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=69",
+    "examples": [
+      {
+        "file": "figures/364-triplane-scanner.png",
+        "side": "back",
+        "alt": "Reconstruction scanographique 3D de la cheville montrant les traits de fracture sur le tibia distal.",
+        "label": "Le trait est médio-latéral dans la métaphyse, horizontal dans la physe et antéro-postérieur dans l’épiphyse.",
+        "credit": "Collège, 5e éd., p. 69, fig. 23",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=69"
+      }
+    ]
+  },
+  "364-062": {
+    "title": "Reconstruction de la cheville",
+    "file": "figures/364-triplane-scanner.png",
+    "side": "back",
+    "alt": "Reconstruction scanographique 3D de la cheville montrant les traits de fracture sur le tibia distal.",
+    "label": "Le scanner montre les différents trajets du trait et aide à apprécier l’atteinte articulaire.",
+    "credit": "Collège, 5e éd., p. 69, fig. 23",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=69"
+  },
+  "364-068": {
+    "title": "Fragment du tibia distal",
+    "file": "figures/364-tillaux.png",
+    "side": "front",
+    "alt": "Radiographie de cheville de face montrant un fragment au bord latéral de l’épiphyse tibiale distale.",
+    "label": "Repère le fragment et son point de départ.",
+    "credit": "Collège, 5e éd., p. 68, fig. 21",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68"
+  },
+  "364-069": {
+    "title": "Deux fractures de la malléole médiale",
+    "file": "figures/364-mc-farland.png",
+    "side": "front",
+    "alt": "Deux radiographies de cheville de face, présentées côte à côte.",
+    "label": "Compare le trajet du trait à gauche et à droite.",
+    "credit": "Collège, 5e éd., p. 68, fig. 19 et 20",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68",
+    "examples": [
+      {
+        "file": "figures/364-mc-farland.png",
+        "side": "back",
+        "alt": "À gauche, Mc Farland Salter IV. À droite, Mc Farland Salter III.",
+        "label": "À gauche, type IV par impaction en varus. À droite, type III par arrachement en valgus.",
+        "credit": "Collège, 5e éd., p. 68, fig. 19 et 20",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68"
+      }
+    ]
+  },
   "363-061": {
     "title": "Inclinaison du trait de fracture",
     "file": "figures/pauwels.png",
