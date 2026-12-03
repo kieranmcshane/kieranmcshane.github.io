@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Orthopédie · Relecture EDN 2027</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="relecture.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="edition">EDN 2027 · Rangs A et B</p>
+      <h1>Orthopédie</h1>
+      <p>Brouillons à relire. Pour signaler une correction, indique le numéro de la carte.</p>
+    </header>
+
+    <section aria-label="Choisir les cartes" class="filters">
+      <label for="item">Item
+        <select id="item">
+          <option value="">Tous les items</option>
+        </select>
+      </label>
+      <label for="rank">Rang
+        <select id="rank">
+          <option value="">A et B</option>
+          <option value="A">A</option>
+          <option value="B">B</option>
+        </select>
+      </label>
+      <label for="query">Rechercher
+        <input id="query" type="search" placeholder="Mot-clé ou n° de carte" autocomplete="off">
+      </label>
+    </section>
+
+    <p id="status" role="status">Chargement des cartes…</p>
+    <noscript>Active JavaScript pour afficher les rectos et les versos.</noscript>
+
+    <section id="study" aria-label="Relecture" hidden>
+      <article id="card">
+        <div class="card-meta">
+          <span id="item-title"></span>
+          <span id="card-rank"></span>
+          <a id="card-id" aria-label="Lien direct vers la carte"></a>
+        </div>
+        <h2 id="front" tabindex="-1"></h2>
+        <p id="figure-source" hidden><a target="_blank" rel="noopener noreferrer">Ouvrir la figure dans la source</a></p>
+        <figure id="radiograph" hidden>
+          <img width="550" height="807" alt="Radiographie de face du rachis.">
+          <figcaption>
+            <span id="mask"><span aria-hidden="true">?</span> Légende masquée</span>
+            <span id="caption-answer" hidden></span>
+            <small><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7993516/" target="_blank" rel="noopener noreferrer">Bao et al., <i>BMC Surgery</i> (2021), fig. 1a recadrée</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small>
+          </figcaption>
+        </figure>
+        <section id="answer" aria-label="Verso" hidden></section>
+        <details id="sources">
+          <summary>Sources de la carte</summary>
+          <ul id="source-list"></ul>
+        </details>
+      </article>
+      <nav class="actions" aria-label="Parcourir les cartes">
+        <button id="previous" type="button">Précédente</button>
+        <button id="reveal" type="button" aria-expanded="false" aria-controls="answer caption-answer">Afficher la réponse</button>
+        <button id="next" type="button">Suivante</button>
+      </nav>
+      <details id="index">
+        <summary>Liste des questions</summary>
+        <ol id="questions"></ol>
+      </details>
+    </section>
+    <footer>
+      <a href="https://www.sofcot.fr/notre-communaute/cfcot">Collège d’orthopédie</a>
+      <a href="https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000048038973">Programme EDN</a>
+    </footer>
+  </main>
+</body>
+</html>
