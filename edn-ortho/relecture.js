@@ -272,7 +272,7 @@ function move(step) {
 async function start() {
   try {
     const [response, illustrations] = await Promise.all([
-      fetch("cartes.json"),
+      fetch("cartes.json", { cache: "no-cache" }),
       fetch("figures.json", { cache: "no-cache" })
         .then((response) => response.ok ? response.json() : {})
         .catch(() => ({})),
