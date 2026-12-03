@@ -22,6 +22,8 @@ const studyFigures = byId("study-figures");
 const answerIllustrations = byId("answer-illustrations");
 const answerFigures = byId("answer-figures");
 let reviewRevision;
+let reviewReleases = [];
+const reviewReleaseByCard = new Map();
 let allCards = [];
 let matching = [];
 let position = 0;
@@ -50,22 +52,11 @@ function sourceLink(source) {
   return li;
 }
 
-// An additive release keeps the storage keys of the cards it carries forward.
-const additiveReviewReleases = [
-  { revision: "73075adc19db358c", additions: [] },
-  { revision: "b81b100915c77853", additions: ["364-067", "364-068", "364-069", "364-070", "365-51"] },
-  { revision: "cc2b35e40fd7e810", additions: ["54-054", "54-055", "54-056", "54-057"] },
-  { revision: "80bd11268505ac56", additions: ["47-39", "47-40", "47-41", "47-42", "47-43"] },
-  { revision: "5dae72872d8bf354", additions: ["363-062"] },
-  { revision: "f3ee4bde34b37539", additions: ["365-52"] },
-];
-
-function reviewKey(card) {
-  const releaseIndex = additiveReviewReleases.findIndex((release) => release.revision === reviewRevision);
-  const previous = additiveReviewReleases.slice(1, releaseIndex + 1)
-    .find((release) => release.additions.includes(card.id));
-  const revision = releaseIndex < 0 ? reviewRevision : previous?.revision ?? additiveReviewReleases[0].revision;
-  return `edn-ortho-feedback:${revision}:${card.id}`;
+function reviewKeys(card) {
+  const first = reviewReleaseByCard.get(card.id) ?? 0;
+  // Cached scripts sometimes filed an unchanged card under the current release.
+  const revisions = [reviewReleases[first], ...reviewReleases.slice(first + 1).reverse()];
+  return revisions.map(({ revision }) => `edn-ortho-feedback:${revision}:${card.id}`);
 }
 
 function showReview(card) {
@@ -143,24 +134,53 @@ function saveReview() {
   byId("review-comment-field").hidden = choice !== "edit";
   if (choice !== "edit") reviewComment.value = "";
   try {
-    if (choice) localStorage.setItem(reviewKey(card), JSON.stringify(record));
-    else localStorage.removeItem(reviewKey(card));
+    const [key, ...otherKeys] = reviewKeys(card);
+    if (choice) localStorage.setItem(key, JSON.stringify(record));
+    for (const otherKey of otherKeys) localStorage.removeItem(otherKey);
+    if (!choice) localStorage.removeItem(key);
   } catch {
     byId("review-storage-error").hidden = false;
   }
   showReviewSummary();
 }
 
+function loadSavedReview(card) {
+  for (const key of reviewKeys(card)) {
+    const saved = localStorage.getItem(key);
+    if (!saved) continue;
+    try {
+      const record = JSON.parse(saved);
+      if (record && ["valid", "edit"].includes(record.choice) && typeof record.comment === "string") return record;
+    } catch {
+      // Ignore a malformed entry so remaining cards and review versions can still load.
+    }
+  }
+}
+
 async function loadReviews(data) {
   if (!crypto.subtle) return;
   const hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(data));
-  reviewRevision = Array.from(new Uint8Array(hash).slice(0, 8), (byte) => byte.toString(16).padStart(2, "0")).join("");
+  const revision = Array.from(new Uint8Array(hash).slice(0, 8), (byte) => byte.toString(16).padStart(2, "0")).join("");
+  try {
+    const response = await fetch(`review-releases.json?cards=${revision}`, { cache: "no-cache" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const releases = await response.json();
+    const releaseIndex = releases.findIndex((release) => release.revision === revision);
+    if (releaseIndex < 0) throw new Error("Review version unavailable");
+    // Only the cards listed as changed start with an empty review for that release.
+    reviewReleases = releases.slice(0, releaseIndex + 1);
+    for (const [index, release] of reviewReleases.entries()) {
+      for (const id of release.changedCards) reviewReleaseByCard.set(id, index);
+    }
+    reviewRevision = revision;
+  } catch {
+    byId("review-version-error").hidden = false;
+    return;
+  }
   try {
     for (const card of allCards) {
-      const record = JSON.parse(localStorage.getItem(reviewKey(card)));
-      if (record && ["valid", "edit"].includes(record.choice) && typeof record.comment === "string") {
-        reviews.set(card.id, record);
-      }
+      const record = loadSavedReview(card);
+      if (record) reviews.set(card.id, record);
     }
   } catch {
     byId("review-storage-error").hidden = false;
