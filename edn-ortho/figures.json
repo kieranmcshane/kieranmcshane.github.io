@@ -68,6 +68,53 @@
       }
     ]
   },
+  "363-027": {
+    "title": "Les quatre types de Garden",
+    "file": "figures/garden-quatre-types.png",
+    "side": "back",
+    "alt": "Quatre paires de schémas et de radiographies, classées de haut en bas de Garden I à Garden IV.",
+    "label": "De haut en bas, Garden I (impactée en valgus), II (non déplacée), III (déplacée avec contact résiduel), IV (perte complète du contact). Le texte p. 398 donne IV pour la dernière ligne, où la figure imprimée indique VI par erreur.",
+    "credit": "Collège, 5e éd., p. 399, fig. 10",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=399"
+  },
+  "363-030": {
+    "title": "Deux fractures cervicales déplacées",
+    "file": "figures/garden-deux-fractures.png",
+    "side": "front",
+    "alt": "Deux exemples de fractures du col fémoral, chacun avec un schéma et sa radiographie correspondante.",
+    "label": "Compare le contact entre les fragments sur l’exemple du haut et sur celui du bas.",
+    "credit": "Collège, 5e éd., p. 399, fig. 10",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=399",
+    "examples": [
+      {
+        "file": "figures/garden-deux-fractures.png",
+        "side": "back",
+        "alt": "En haut, Garden IV. En bas, Garden III.",
+        "label": "En haut, Garden IV, perte complète du contact. En bas, Garden III, contact résiduel.",
+        "credit": "Collège, 5e éd., tableau p. 398 et fig. 10 p. 399",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=398"
+      }
+    ]
+  },
+  "363-062": {
+    "title": "Les quatre traits trochantériens",
+    "file": "figures/trochanter-classification.png",
+    "side": "back",
+    "alt": "Schéma légendé des quatre fractures. Bleu, cervico-trochantérienne. Vert, per-trochantérienne. Violet, sous-trochantérienne. Orange, trochantéro-diaphysaire.",
+    "label": "Classification selon le siège du trait de fracture.",
+    "credit": "Collège, 5e éd., p. 399, fig. 11",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=399",
+    "examples": [
+      {
+        "file": "figures/trochanter-traits.png",
+        "side": "front",
+        "alt": "Le schéma montre quatre traits colorés. Le trait bleu traverse la base du col. Les traits vert, violet et orange passent par des zones différentes du massif trochantérien ou plus bas.",
+        "label": "Nomme les traits bleu, vert, violet et orange.",
+        "credit": "Collège, 5e éd., p. 399, fig. 11",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=399"
+      }
+    ]
+  },
   "363-061": {
     "title": "Inclinaison du trait de fracture",
     "file": "figures/pauwels.png",
