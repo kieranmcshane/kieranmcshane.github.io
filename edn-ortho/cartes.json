@@ -17878,6 +17878,29 @@
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=438"
           }
         ]
+      },
+      {
+        "id": "365-52",
+        "rank": "A",
+        "front": "En cas de suspicion de syndrome de la loge antérieure de la jambe, où tester la sensibilité du nerf fibulaire profond ?",
+        "back": [
+          "Entre le gros orteil et le deuxième orteil, dans le premier espace interdigital dorsal.",
+          "Une hypoesthésie à cet endroit est un signe possible. La douleur disproportionnée et l’étirement passif douloureux restent des signes d’alerte, même si la sensibilité est conservée."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e éd., p. 435–436",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=435"
+          },
+          {
+            "label": "AO Surgery Reference · syndrome des loges de la jambe",
+            "url": "https://surgeryreference.aofoundation.org/cmf/reconstruction/further-reading/compartment-syndrome-in-the-leg"
+          },
+          {
+            "label": "Manning et al. · innervation de la première commissure",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32196762/"
+          }
+        ]
       }
     ]
   }

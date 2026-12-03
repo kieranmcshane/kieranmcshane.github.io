@@ -57,6 +57,7 @@ const additiveReviewReleases = [
   { revision: "cc2b35e40fd7e810", additions: ["54-054", "54-055", "54-056", "54-057"] },
   { revision: "80bd11268505ac56", additions: ["47-39", "47-40", "47-41", "47-42", "47-43"] },
   { revision: "5dae72872d8bf354", additions: ["363-062"] },
+  { revision: "f3ee4bde34b37539", additions: ["365-52"] },
 ];
 
 function reviewKey(card) {

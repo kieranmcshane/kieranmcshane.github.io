@@ -391,6 +391,53 @@
     "credit": "Collège, 5e éd., p. 57",
     "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=57"
   },
+  "365-12": {
+    "title": "Contentions bivalvée et fenêtrée",
+    "file": "figures/365-contention-bivalvee.jpg",
+    "side": "back",
+    "alt": "Contention de cheville en deux parties maintenues ensemble par des bandes.",
+    "label": "Bivalvée. Les deux coques peuvent s’ouvrir pour un soin ou un contrôle cutané.",
+    "credit": "Collège, 5e éd., p. 426, fig. 9",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=426",
+    "examples": [
+      {
+        "file": "figures/365-contention-fenetree.jpg",
+        "side": "back",
+        "alt": "Contention de cheville avec ouverture rectangulaire sur le côté.",
+        "label": "Fenêtrée. L’ouverture donne un accès localisé pour les soins ou les contrôles.",
+        "credit": "Collège, 5e éd., p. 427, fig. 10",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=427"
+      }
+    ]
+  },
+  "365-22": {
+    "title": "Points de compression nerveuse",
+    "file": "figures/365-nerf-fibulaire.jpg",
+    "side": "back",
+    "alt": "Le nerf fibulaire commun contourne le col de la fibula et se divise en branches superficielle et profonde.",
+    "label": "Nerf fibulaire commun au col de la fibula.",
+    "credit": "Collège, 5e éd., p. 434, fig. 28",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=434",
+    "examples": [
+      {
+        "file": "figures/365-nerf-ulnaire.jpg",
+        "side": "back",
+        "alt": "Le nerf ulnaire est représenté le long de la face médiale du coude.",
+        "label": "Nerf ulnaire à la face médiale du coude.",
+        "credit": "Collège, 5e éd., p. 434, fig. 29",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=434"
+      }
+    ]
+  },
+  "365-52": {
+    "title": "Coupe de la jambe au niveau des loges",
+    "file": "figures/365-loges-jambe.jpg",
+    "side": "back",
+    "alt": "Coupe de jambe montrant les loges antérieure, latérale et les deux loges postérieures.",
+    "label": "Repère la loge antérieure, en avant de la membrane interosseuse.",
+    "credit": "Collège, 5e éd., p. 435, fig. 31",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=435"
+  },
   "365-23": {
     "title": "Pression et perfusion dans une loge musculaire",
     "file": "figures/pression-loge.png",
