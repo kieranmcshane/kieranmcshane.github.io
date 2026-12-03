@@ -19,6 +19,8 @@ const reviewMessage = byId("review-message");
 const reviewCopy = byId("review-copy");
 const reviews = new Map();
 const studyFigures = byId("study-figures");
+const answerIllustrations = byId("answer-illustrations");
+const answerFigures = byId("answer-figures");
 let reviewRevision;
 let allCards = [];
 let matching = [];
@@ -34,9 +36,7 @@ function setAnswer(shown) {
   reveal.textContent = shown ? "Masquer la réponse" : "Afficher la réponse";
   byId("mask").hidden = shown;
   byId("caption-answer").hidden = !shown;
-  for (const figure of studyFigures.children) {
-    figure.hidden = figure.dataset.side === "back" && !shown;
-  }
+  answerIllustrations.open = shown && !answerIllustrations.hidden;
 }
 
 function sourceLink(source) {
@@ -76,7 +76,6 @@ function showReview(card) {
 
 function renderIllustration(illustration) {
   const figure = byId("figure-template").content.firstElementChild.cloneNode(true);
-  figure.dataset.side = illustration.side;
   const link = figure.querySelector(".open-study-figure");
   link.href = illustration.file;
   const picture = link.firstElementChild;
@@ -96,12 +95,13 @@ function renderIllustration(illustration) {
 }
 
 function showFigureIndex() {
-  const illustrated = allCards.filter((card) => card.illustration || card.image);
+  const illustrated = allCards.filter((card) => card.illustration || card.image || card.figure);
   byId("figure-links").replaceChildren(...illustrated.map((card) => {
     const li = document.createElement("li");
     const link = document.createElement("a");
     link.href = fragment(card);
-    link.textContent = `${card.id} · ${card.illustration?.title ?? "Radiographie du rachis"}`;
+    const title = card.illustration?.title ?? (card.image ? "Radiographie du rachis" : "Figure du Collège");
+    link.textContent = `${card.id} · ${title}`;
     li.append(link);
     return li;
   }));
@@ -202,7 +202,11 @@ function showCard({ updateUrl = false, focus = false } = {}) {
   }));
   const illustrations = [...(card.illustration?.examples ?? [])];
   if (card.illustration?.file) illustrations.push(card.illustration);
-  studyFigures.replaceChildren(...illustrations.map(renderIllustration));
+  const frontFigures = illustrations.filter((illustration) => illustration.side !== "back");
+  const backFigures = illustrations.filter((illustration) => illustration.side === "back");
+  studyFigures.replaceChildren(...frontFigures.map(renderIllustration));
+  answerFigures.replaceChildren(...backFigures.map(renderIllustration));
+  answerIllustrations.hidden = !backFigures.length;
   setAnswer(false);
   showReview(card);
   byId("source-list").replaceChildren(...card.sources.map(sourceLink));

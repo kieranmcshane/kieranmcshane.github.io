@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Orthopédie · Relecture EDN 2027</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="relecture.js?v=ed0b5eb024aae738" defer></script>
+  <link rel="stylesheet" href="style.css?v=a671a76c05e8337e">
+  <script src="relecture.js?v=0d52ce5f17eff62c" defer></script>
 </head>
 <body>
   <main>
@@ -54,8 +54,12 @@
             <small><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7993516/" target="_blank" rel="noopener noreferrer">Bao et al., <i>BMC Surgery</i> (2021), fig. 1a recadrée</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small>
           </figcaption>
         </figure>
-        <section id="answer" aria-label="Verso" hidden></section>
         <div id="study-figures"></div>
+        <section id="answer" aria-label="Verso" hidden></section>
+        <details id="answer-illustrations" hidden>
+          <summary>Illustration du verso</summary>
+          <div id="answer-figures"></div>
+        </details>
         <template id="figure-template">
           <figure class="study-figure">
             <a class="open-study-figure" target="_blank" rel="noopener" aria-label="Agrandir l’illustration"><img alt=""></a>
@@ -72,7 +76,7 @@
       </article>
       <nav class="actions" aria-label="Parcourir les cartes">
         <button id="previous" type="button">Précédente</button>
-        <button id="reveal" type="button" aria-expanded="false" aria-controls="answer caption-answer">Afficher la réponse</button>
+        <button id="reveal" type="button" aria-expanded="false" aria-controls="answer caption-answer answer-illustrations">Afficher la réponse</button>
         <button id="next" type="button">Suivante</button>
       </nav>
       <section id="card-review" aria-label="Avis sur la carte" hidden>
@@ -93,7 +97,7 @@
       </details>
     </section>
     <details id="figure-index" hidden>
-      <summary>Cartes avec une figure intégrée</summary>
+      <summary>Cartes illustrées et figures du Collège</summary>
       <ul id="figure-links"></ul>
     </details>
     <details id="review-summary" hidden>
