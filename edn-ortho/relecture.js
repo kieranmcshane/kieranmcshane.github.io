@@ -13,6 +13,12 @@ const index = byId("index");
 const photo = byId("radiograph");
 const previous = byId("previous");
 const next = byId("next");
+const reviewChoice = byId("review-choice");
+const reviewComment = byId("review-comment");
+const reviewMessage = byId("review-message");
+const reviewCopy = byId("review-copy");
+const reviews = new Map();
+let reviewRevision;
 let allCards = [];
 let matching = [];
 let position = 0;
@@ -37,6 +43,77 @@ function sourceLink(source) {
   link.rel = "noopener noreferrer";
   li.append(link);
   return li;
+}
+
+function reviewKey(card) {
+  return `edn-ortho-feedback:${reviewRevision}:${card.id}`;
+}
+
+function showReview(card) {
+  byId("card-review").hidden = !reviewRevision;
+  const record = reviews.get(card.id);
+  reviewChoice.value = record?.choice ?? "";
+  reviewComment.value = record?.comment ?? "";
+  byId("review-comment-field").hidden = reviewChoice.value !== "edit";
+}
+
+function showReviewSummary() {
+  const valid = [];
+  const edits = [];
+  for (const card of allCards) {
+    const record = reviews.get(card.id);
+    if (record?.choice === "valid") valid.push(card.id);
+    if (record?.choice === "edit") {
+      const comment = record.comment.trim().replace(/\s+/g, " ");
+      edits.push(comment ? `${card.id} – ${comment}` : card.id);
+    }
+  }
+  const hasReviews = valid.length + edits.length > 0;
+  byId("review-count").textContent = hasReviews ? `(${valid.length + edits.length})` : "";
+  byId("review-message-field").hidden = !hasReviews;
+  reviewCopy.disabled = !hasReviews;
+  byId("review-copy-status").textContent = "";
+  reviewMessage.value = hasReviews ? [
+    `Relecture orthopédie EDN 2027 · version ${reviewRevision}`,
+    valid.length ? `Validées\n${valid.join(", ")}` : "",
+    edits.length ? `À corriger\n${edits.join("\n")}` : "",
+  ].filter(Boolean).join("\n\n") : "";
+}
+
+function saveReview() {
+  const card = matching[position];
+  if (!card || !reviewRevision) return;
+  const choice = reviewChoice.value;
+  const record = { choice, comment: choice === "edit" ? reviewComment.value : "" };
+  if (choice) reviews.set(card.id, record);
+  else reviews.delete(card.id);
+  byId("review-comment-field").hidden = choice !== "edit";
+  if (choice !== "edit") reviewComment.value = "";
+  try {
+    if (choice) localStorage.setItem(reviewKey(card), JSON.stringify(record));
+    else localStorage.removeItem(reviewKey(card));
+  } catch {
+    byId("review-storage-error").hidden = false;
+  }
+  showReviewSummary();
+}
+
+async function loadReviews(data) {
+  if (!crypto.subtle) return;
+  const hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(data));
+  reviewRevision = Array.from(new Uint8Array(hash).slice(0, 8), (byte) => byte.toString(16).padStart(2, "0")).join("");
+  try {
+    for (const card of allCards) {
+      const record = JSON.parse(localStorage.getItem(reviewKey(card)));
+      if (record && ["valid", "edit"].includes(record.choice) && typeof record.comment === "string") {
+        reviews.set(card.id, record);
+      }
+    }
+  } catch {
+    byId("review-storage-error").hidden = false;
+  }
+  byId("review-summary").hidden = false;
+  showReviewSummary();
 }
 
 function showCard({ updateUrl = false, focus = false } = {}) {
@@ -69,6 +146,7 @@ function showCard({ updateUrl = false, focus = false } = {}) {
     return paragraph;
   }));
   setAnswer(false);
+  showReview(card);
   byId("source-list").replaceChildren(...card.sources.map(sourceLink));
   byId("sources").open = false;
   previous.disabled = position === 0;
@@ -131,7 +209,8 @@ async function start() {
   try {
     const response = await fetch("cartes.json");
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const items = await response.json();
+    const data = await response.text();
+    const items = JSON.parse(data);
     for (const { item, title, cards } of items) {
       itemSelect.add(new Option(`${item} · ${title} (${cards.length})`, item));
       for (const card of cards) {
@@ -140,6 +219,8 @@ async function start() {
       }
     }
     openFragment();
+    await loadReviews(data);
+    if (matching[position]) showReview(matching[position]);
   } catch (error) {
     status.textContent = "Le chargement des cartes a échoué. Recharge la page pour réessayer.";
     console.error(error);
@@ -155,5 +236,18 @@ index.addEventListener("toggle", () => {
 reveal.addEventListener("click", () => setAnswer(reveal.getAttribute("aria-expanded") !== "true"));
 previous.addEventListener("click", () => move(-1));
 next.addEventListener("click", () => move(1));
+reviewChoice.addEventListener("change", saveReview);
+reviewComment.addEventListener("input", saveReview);
+reviewCopy.addEventListener("click", async () => {
+  const feedback = byId("review-copy-status");
+  try {
+    await navigator.clipboard.writeText(reviewMessage.value);
+    feedback.textContent = "Récapitulatif copié.";
+  } catch {
+    reviewMessage.focus();
+    reviewMessage.select();
+    feedback.textContent = "Le texte est sélectionné. Copie-le dans Messages.";
+  }
+});
 window.addEventListener("hashchange", openFragment);
 start();

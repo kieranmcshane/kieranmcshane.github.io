@@ -13,7 +13,7 @@
     <header>
       <p class="edition">EDN 2027 · Rangs A et B</p>
       <h1>Orthopédie</h1>
-      <p>Brouillons à relire. Pour signaler une correction, indique le numéro de la carte.</p>
+      <p>Brouillons à relire. Tu peux noter ton avis sur chaque carte, puis copier le récapitulatif.</p>
     </header>
 
     <section aria-label="Choisir les cartes" class="filters">
@@ -65,11 +65,33 @@
         <button id="reveal" type="button" aria-expanded="false" aria-controls="answer caption-answer">Afficher la réponse</button>
         <button id="next" type="button">Suivante</button>
       </nav>
+      <section id="card-review" aria-label="Avis sur la carte" hidden>
+        <label for="review-choice">Avis sur la carte
+          <select id="review-choice">
+            <option value="">À relire</option>
+            <option value="valid">Validée</option>
+            <option value="edit">À corriger</option>
+          </select>
+        </label>
+        <label id="review-comment-field" for="review-comment" hidden>Ce qu’il faut corriger
+          <textarea id="review-comment" rows="2" maxlength="400"></textarea>
+        </label>
+      </section>
       <details id="index">
         <summary>Liste des questions</summary>
         <ol id="questions"></ol>
       </details>
     </section>
+    <details id="review-summary" hidden>
+      <summary>Récapitulatif des avis <span id="review-count"></span></summary>
+      <p>Les avis restent dans ce navigateur. Copie le récapitulatif pour l’envoyer dans Messages.</p>
+      <p id="review-storage-error" role="status" hidden>Ce navigateur ne conserve pas les avis après la fermeture de la page. Copie le récapitulatif avant de quitter.</p>
+      <label id="review-message-field" for="review-message" hidden>Texte à envoyer
+        <textarea id="review-message" rows="6" readonly></textarea>
+      </label>
+      <button id="review-copy" type="button" disabled>Copier le récapitulatif</button>
+      <span id="review-copy-status" role="status"></span>
+    </details>
     <footer>
       <a href="https://www.sofcot.fr/notre-communaute/cfcot">Collège d’orthopédie</a>
       <a href="https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000048038973">Programme EDN</a>
