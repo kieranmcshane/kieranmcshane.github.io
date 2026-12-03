@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Orthopédie · Masques de relecture</title>
   <link rel="stylesheet" href="../style.css?v=a671a76c05e8337e">
-  <script src="masques.js" defer></script>
+  <script src="masques.js?v=f7c334ebc1b56c60" defer></script>
   <style>
     nav { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin-block: 1rem; }
     section > h2 { margin: 1.65rem 0 .45rem; }
@@ -48,7 +48,7 @@
           <option value="recto">Initial</option>
           <option value="adjusted">Élargi</option>
         </select>
-        <p>Choisis « Élargi » pour couvrir toute la légende en gardant la flèche visible.</p>
+        <p>Choisis « Élargi » pour couvrir toute la légende en gardant la flèche visible. La largeur s’applique aussi aux deux cartes suivantes, où cette légende reste cachée au verso.</p>
         <div class="planche">
           <img src="../captures/media/f1ed455c47091a8f74679dff.png" width="1000" height="550" alt="Radiographies de la cheville de face et de profil.">
           <img src="../captures/media/b333d2d2854098dba97a87e4.svg" data-mask="recto" width="1000" height="550" alt="">
@@ -58,22 +58,26 @@
         <button class="toggle-mask" type="button" aria-controls="reponse-cheville-1" aria-expanded="false">Afficher le verso</button>
         <p id="reponse-cheville-1" hidden>Diastasis tibiofibulaire distal.</p>
       </article>
-      <article data-demo>
+      <article data-demo data-mode="rect-mode">
         <h3>Deuxième légende de la vue de face</h3>
         <div class="planche">
           <img src="../captures/media/f1ed455c47091a8f74679dff.png" width="1000" height="550" alt="Radiographies de la cheville de face et de profil.">
           <img src="../captures/media/e83fb778f0d897f466121a06.svg" data-mask="recto" width="1000" height="550" alt="">
           <img src="../captures/media/ae0f1ce69598f51181aae2c7.svg" data-mask="answer" width="1000" height="550" alt="" hidden>
+          <img src="rectangle-ajuste-2-question.svg" data-mask="adjusted" width="1000" height="550" alt="" hidden>
+          <img src="rectangle-ajuste-2-reponse.svg" data-mask="adjusted-answer" width="1000" height="550" alt="" hidden>
         </div>
         <button class="toggle-mask" type="button" aria-controls="reponse-cheville-2" aria-expanded="false">Afficher le verso</button>
         <p id="reponse-cheville-2" hidden>Diastasis talotibial.</p>
       </article>
-      <article data-demo>
+      <article data-demo data-mode="rect-mode">
         <h3>Légende de la vue de profil</h3>
         <div class="planche">
           <img src="../captures/media/f1ed455c47091a8f74679dff.png" width="1000" height="550" alt="Radiographies de la cheville de face et de profil.">
           <img src="../captures/media/caf10b4b8b2843c58b3eec06.svg" data-mask="recto" width="1000" height="550" alt="">
           <img src="../captures/media/379d128f6c9a21827e8abe33.svg" data-mask="answer" width="1000" height="550" alt="" hidden>
+          <img src="rectangle-ajuste-3-question.svg" data-mask="adjusted" width="1000" height="550" alt="" hidden>
+          <img src="rectangle-ajuste-3-reponse.svg" data-mask="adjusted-answer" width="1000" height="550" alt="" hidden>
         </div>
         <button class="toggle-mask" type="button" aria-controls="reponse-cheville-3" aria-expanded="false">Afficher le verso</button>
         <p id="reponse-cheville-3" hidden>Fracture postérieure du pilon tibial.</p>

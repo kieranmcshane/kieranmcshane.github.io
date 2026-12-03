@@ -1,11 +1,17 @@
 for (const demo of document.querySelectorAll("[data-demo]")) {
   const button = demo.querySelector("button");
-  const mode = demo.querySelector("select");
+  const mode = demo.dataset.mode
+    ? document.getElementById(demo.dataset.mode)
+    : demo.querySelector("select");
   const panels = demo.querySelectorAll("[data-mask]");
+  const masks = new Set(Array.from(panels, (panel) => panel.dataset.mask));
   const answer = document.getElementById(button.getAttribute("aria-controls"));
 
   function show(revealed) {
-    const visibleMask = revealed ? "answer" : (mode?.value ?? "recto");
+    const selected = mode?.value ?? "recto";
+    const adjustedAnswer = `${selected}-answer`;
+    const answerMask = masks.has(adjustedAnswer) ? adjustedAnswer : "answer";
+    const visibleMask = revealed ? answerMask : selected;
     for (const panel of panels) {
       panel.hidden = panel.dataset.mask !== visibleMask;
     }
