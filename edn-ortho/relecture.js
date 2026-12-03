@@ -18,6 +18,7 @@ const reviewComment = byId("review-comment");
 const reviewMessage = byId("review-message");
 const reviewCopy = byId("review-copy");
 const reviews = new Map();
+const studyFigure = byId("study-figure");
 let reviewRevision;
 let allCards = [];
 let matching = [];
@@ -32,6 +33,8 @@ function setAnswer(shown) {
   reveal.textContent = shown ? "Masquer la réponse" : "Afficher la réponse";
   byId("mask").hidden = shown;
   byId("caption-answer").hidden = !shown;
+  const illustration = matching[position]?.illustration;
+  studyFigure.hidden = !illustration || (illustration.side === "back" && !shown);
 }
 
 function sourceLink(source) {
@@ -55,6 +58,38 @@ function showReview(card) {
   reviewChoice.value = record?.choice ?? "";
   reviewComment.value = record?.comment ?? "";
   byId("review-comment-field").hidden = reviewChoice.value !== "edit";
+}
+
+function showIllustration(illustration) {
+  if (!illustration) return;
+  const link = byId("open-study-figure");
+  link.href = illustration.file;
+  const picture = link.firstElementChild;
+  picture.alt = illustration.alt;
+  picture.src = illustration.file;
+  byId("study-figure-label").textContent = illustration.label;
+  const source = byId("study-figure-source");
+  source.href = illustration.source;
+  source.textContent = illustration.credit;
+  const license = byId("study-figure-license");
+  license.hidden = !illustration.license;
+  if (illustration.license) {
+    license.href = illustration.license.url;
+    license.textContent = illustration.license.label;
+  }
+}
+
+function showFigureIndex() {
+  const illustrated = allCards.filter((card) => card.illustration || card.image);
+  byId("figure-links").replaceChildren(...illustrated.map((card) => {
+    const li = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = fragment(card);
+    link.textContent = `${card.id} · ${card.illustration?.title ?? "Radiographie du rachis"}`;
+    li.append(link);
+    return li;
+  }));
+  byId("figure-index").hidden = !illustrated.length;
 }
 
 function showReviewSummary() {
@@ -145,6 +180,7 @@ function showCard({ updateUrl = false, focus = false } = {}) {
     paragraph.textContent = line;
     return paragraph;
   }));
+  showIllustration(card.illustration);
   setAnswer(false);
   showReview(card);
   byId("source-list").replaceChildren(...card.sources.map(sourceLink));
@@ -207,7 +243,10 @@ function move(step) {
 
 async function start() {
   try {
-    const response = await fetch("cartes.json");
+    const [response, illustrations] = await Promise.all([
+      fetch("cartes.json"),
+      fetch("figures.json").then((response) => response.ok ? response.json() : {}).catch(() => ({})),
+    ]);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.text();
     const items = JSON.parse(data);
@@ -215,10 +254,11 @@ async function start() {
       itemSelect.add(new Option(`${item} · ${title} (${cards.length})`, item));
       for (const card of cards) {
         const searchText = searchable([card.id, title, card.front, ...card.back].join(" "));
-        allCards.push({ ...card, item, title, searchText });
+        allCards.push({ ...card, item, title, searchText, illustration: illustrations[card.id] });
       }
     }
     openFragment();
+    showFigureIndex();
     await loadReviews(data);
     if (matching[position]) showReview(matching[position]);
   } catch (error) {

@@ -1,0 +1,59 @@
+{
+  "361-14-7": {
+    "title": "Épaule, profil scapulaire",
+    "file": "figures/epaule-y.png",
+    "side": "front",
+    "alt": "Radiographie du profil scapulaire droit, en Y.",
+    "label": "Autre cas illustrant le même déplacement.",
+    "credit": "James Heilman, MD · AnterDis.png",
+    "source": "https://commons.wikimedia.org/wiki/File:AnterDis.png",
+    "license": {"label": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}
+  },
+  "361-18-base-4": {
+    "title": "Syndesmose et fractures malléolaires",
+    "file": "figures/syndesmose.png",
+    "side": "back",
+    "alt": "Trois traits fibulaires placés sous la syndesmose distale, à son niveau et au-dessus.",
+    "label": "Schéma original du niveau du trait fibulaire.",
+    "credit": "Collège, 5e éd., p. 361–363",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=361"
+  },
+  "361-18-base-5": {
+    "title": "Rapports tibia–talus sur le profil",
+    "file": "figures/profil-cheville.png",
+    "side": "back",
+    "alt": "À gauche, le talus est en regard du tibia. À droite, il est déplacé vers l’arrière.",
+    "label": "Schéma original. Les clichés de référence sont dans la figure du Collège.",
+    "credit": "Collège, 5e éd., figure 8, p. 365",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=365"
+  },
+  "carte-femur-4": {
+    "title": "Bassin de face",
+    "file": "figures/femur-col.png",
+    "side": "front",
+    "alt": "Radiographie du bassin de face, avec repère de côté droit.",
+    "label": "Autre cas pour repérer la rupture du col.",
+    "credit": "Drvaram · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Neck_of_Femur_fracture_Right_side_in_a_80_years_old_female_patient.png",
+    "license": {"label": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}
+  },
+  "carte-radius-2": {
+    "title": "Radiographies du poignet",
+    "file": "figures/colles.jpg",
+    "side": "back",
+    "alt": "Trois vues radiographiques du poignet avec des cercles autour du foyer de fracture.",
+    "label": "Autre cas, annoté par l’auteur de la figure.",
+    "credit": "Ashish j29 · Colles fracture.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Colles_fracture.JPG",
+    "license": {"label": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0/"}
+  },
+  "363-061": {
+    "title": "Inclinaison du trait de fracture",
+    "file": "figures/pauwels.png",
+    "side": "back",
+    "alt": "Types de Pauwels selon le Collège. Type I, moins de 30 degrés. Type II, de 30 à 50 degrés. Type III, plus de 50 degrés.",
+    "label": "Schéma original avec trois inclinaisons représentatives.",
+    "credit": "Collège, 5e éd., p. 397–398",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=397"
+  }
+}
