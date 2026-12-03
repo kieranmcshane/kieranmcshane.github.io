@@ -1,16 +1,27 @@
 {
   "361-14-7": {
-    "title": "Épaule, profil scapulaire",
-    "file": "figures/epaule-y.png",
+    "title": "Épaule de face et de profil",
+    "file": "figures/361-epaule-face-profil.png",
     "side": "front",
-    "alt": "Radiographie du profil scapulaire droit, en Y.",
-    "label": "Autre cas illustrant le même déplacement.",
-    "credit": "James Heilman, MD · AnterDis.png",
-    "source": "https://commons.wikimedia.org/wiki/File:AnterDis.png",
-    "license": {
-      "label": "CC BY-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
+    "alt": "Deux radiographies de l’épaule gauche après traumatisme, de face à gauche et de profil scapulaire à droite.",
+    "label": "Cliché de face à gauche et profil de Lamy à droite.",
+    "credit": "Collège, 5e éd., fig. 4, p. 290",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=290",
+    "examples": [
+      {
+        "title": "Épaule, profil scapulaire",
+        "file": "figures/epaule-y.png",
+        "side": "back",
+        "alt": "Radiographie du profil scapulaire droit, en Y.",
+        "label": "Autre cas sur un profil scapulaire droit.",
+        "credit": "James Heilman, MD · AnterDis.png",
+        "source": "https://commons.wikimedia.org/wiki/File:AnterDis.png",
+        "license": {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    ]
   },
   "361-18-base-4": {
     "title": "Syndesmose et fractures malléolaires",
@@ -33,17 +44,28 @@
     "referenceLabel": "Ouvrir la radiographie avec son masque"
   },
   "carte-femur-4": {
-    "title": "Bassin de face",
-    "file": "figures/femur-col.png",
+    "title": "Hanche droite de face",
+    "file": "figures/363-hanche-droite-face.png",
     "side": "front",
-    "alt": "Radiographie du bassin de face, avec repère de côté droit.",
-    "label": "Autre cas pour repérer la rupture du col.",
-    "credit": "Drvaram · Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Neck_of_Femur_fracture_Right_side_in_a_80_years_old_female_patient.png",
-    "license": {
-      "label": "CC BY-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
+    "alt": "Cliché préopératoire de face de la hanche droite, centré sur l’extrémité proximale du fémur et l’acétabulum.",
+    "label": "Cliché préopératoire de la hanche droite, de face.",
+    "credit": "Collège, 5e éd., exemple p. 407",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=407",
+    "examples": [
+      {
+        "title": "Bassin de face",
+        "file": "figures/femur-col.png",
+        "side": "back",
+        "alt": "Radiographie du bassin de face, avec repère de côté droit.",
+        "label": "Autre cas sur un cliché de bassin de face.",
+        "credit": "Drvaram · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Neck_of_Femur_fracture_Right_side_in_a_80_years_old_female_patient.png",
+        "license": {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    ]
   },
   "carte-radius-2": {
     "title": "Radiographies du poignet",
