@@ -620,6 +620,91 @@
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=28"
           }
         ]
+      },
+      {
+        "id": "47-39",
+        "rank": "B",
+        "front": "Pourquoi l’échographie est-elle utile pour étudier la hanche du jeune nourrisson ?",
+        "back": [
+          "Elle montre la tête fémorale encore cartilagineuse. Avant l’apparition du noyau d’ossification de l’épiphyse fémorale supérieure, la radiographie est plus difficile à interpréter."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 21",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=21"
+          }
+        ]
+      },
+      {
+        "id": "47-40",
+        "rank": "A",
+        "front": "Dans quels plans examiner le rachis au dépistage clinique d’une scoliose, et que rechercher ?",
+        "back": [
+          "De face et de dos, vérifier l’horizontalité du bassin et rechercher une asymétrie des épaules ou des plis de taille.",
+          "De profil, examiner les courbures sagittales. Un aplatissement des courbures peut accompagner la scoliose.",
+          "En antéflexion, rechercher une gibbosité thoracique ou lombaire."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 30",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=30"
+          },
+          {
+            "label": "Collège, 5e édition, p. 31",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=31"
+          }
+        ]
+      },
+      {
+        "id": "47-41",
+        "rank": "B",
+        "front": "Comment mesurer l’angle de Cobb sur la radiographie de face d’une scoliose ?",
+        "back": [
+          "Repérer les vertèbres limites supérieure et inférieure, les plus inclinées de la courbure.",
+          "Tracer les lignes le long du plateau supérieur de la vertèbre limite haute et du plateau inférieur de la vertèbre limite basse. L’angle entre leurs perpendiculaires est l’angle de Cobb."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 32",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=32"
+          }
+        ]
+      },
+      {
+        "id": "47-42",
+        "rank": "B",
+        "front": "Quels repères le Collège utilise-t-il pour mesurer cliniquement une hypercyphose thoracique ?",
+        "back": [
+          "Les flèches sagittales cervicale et lombaire, mesurées au niveau des processus épineux aux points les plus creux des deux lordoses."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 33",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=33"
+          },
+          {
+            "label": "Collège, 5e édition, p. 34",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=34"
+          }
+        ]
+      },
+      {
+        "id": "47-43",
+        "rank": "A",
+        "front": "Pourquoi un membre inférieur peut-il paraître plus court dans une luxation congénitale unilatérale de hanche ?",
+        "back": [
+          "L’épiphyse fémorale supérieure est déplacée en haut et en arrière, en dehors de l’acétabulum. Cette position donne une impression de raccourcissement du côté luxé."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 20",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=20"
+          },
+          {
+            "label": "Collège, 5e édition, p. 21",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=21"
+          }
+        ]
       }
     ]
   },
