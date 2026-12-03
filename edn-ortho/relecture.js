@@ -18,7 +18,7 @@ const reviewComment = byId("review-comment");
 const reviewMessage = byId("review-message");
 const reviewCopy = byId("review-copy");
 const reviews = new Map();
-const studyFigure = byId("study-figure");
+const studyFigures = byId("study-figures");
 let reviewRevision;
 let allCards = [];
 let matching = [];
@@ -33,8 +33,9 @@ function setAnswer(shown) {
   reveal.textContent = shown ? "Masquer la réponse" : "Afficher la réponse";
   byId("mask").hidden = shown;
   byId("caption-answer").hidden = !shown;
-  const illustration = matching[position]?.illustration;
-  studyFigure.hidden = !illustration || (illustration.side === "back" && !shown);
+  for (const figure of studyFigures.children) {
+    figure.hidden = figure.dataset.side === "back" && !shown;
+  }
 }
 
 function sourceLink(source) {
@@ -60,23 +61,25 @@ function showReview(card) {
   byId("review-comment-field").hidden = reviewChoice.value !== "edit";
 }
 
-function showIllustration(illustration) {
-  if (!illustration) return;
-  const link = byId("open-study-figure");
+function renderIllustration(illustration) {
+  const figure = byId("figure-template").content.firstElementChild.cloneNode(true);
+  figure.dataset.side = illustration.side;
+  const link = figure.querySelector(".open-study-figure");
   link.href = illustration.file;
   const picture = link.firstElementChild;
   picture.alt = illustration.alt;
   picture.src = illustration.file;
-  byId("study-figure-label").textContent = illustration.label;
-  const source = byId("study-figure-source");
+  figure.querySelector(".study-figure-label").textContent = illustration.label;
+  const source = figure.querySelector(".study-figure-source");
   source.href = illustration.source;
   source.textContent = illustration.credit;
-  const license = byId("study-figure-license");
-  license.hidden = !illustration.license;
   if (illustration.license) {
+    const license = figure.querySelector(".study-figure-license");
+    license.hidden = false;
     license.href = illustration.license.url;
     license.textContent = illustration.license.label;
   }
+  return figure;
 }
 
 function showFigureIndex() {
@@ -167,8 +170,12 @@ function showCard({ updateUrl = false, focus = false } = {}) {
   cardId.textContent = card.id;
   cardId.href = fragment(card);
   const figure = byId("figure-source");
-  figure.hidden = !card.figure;
-  if (card.figure) figure.firstElementChild.href = card.figure;
+  const originalFigure = card.illustration?.reference ?? card.figure;
+  figure.hidden = !originalFigure;
+  if (originalFigure) {
+    figure.firstElementChild.href = originalFigure;
+    figure.firstElementChild.textContent = card.illustration?.referenceLabel ?? "Ouvrir la figure dans la source";
+  }
   photo.hidden = !card.image;
   if (card.image) {
     photo.firstElementChild.src = card.image;
@@ -180,7 +187,8 @@ function showCard({ updateUrl = false, focus = false } = {}) {
     paragraph.textContent = line;
     return paragraph;
   }));
-  showIllustration(card.illustration);
+  const illustrations = card.illustration ? [...(card.illustration.examples ?? []), card.illustration] : [];
+  studyFigures.replaceChildren(...illustrations.map(renderIllustration));
   setAnswer(false);
   showReview(card);
   byId("source-list").replaceChildren(...card.sources.map(sourceLink));

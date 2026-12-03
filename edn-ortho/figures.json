@@ -7,7 +7,10 @@
     "label": "Autre cas illustrant le même déplacement.",
     "credit": "James Heilman, MD · AnterDis.png",
     "source": "https://commons.wikimedia.org/wiki/File:AnterDis.png",
-    "license": {"label": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
   },
   "361-18-base-4": {
     "title": "Syndesmose et fractures malléolaires",
@@ -35,7 +38,10 @@
     "label": "Autre cas pour repérer la rupture du col.",
     "credit": "Drvaram · Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Neck_of_Femur_fracture_Right_side_in_a_80_years_old_female_patient.png",
-    "license": {"label": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
   },
   "carte-radius-2": {
     "title": "Radiographies du poignet",
@@ -45,7 +51,10 @@
     "label": "Autre cas, annoté par l’auteur de la figure.",
     "credit": "Ashish j29 · Colles fracture.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:Colles_fracture.JPG",
-    "license": {"label": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0/"}
+    "license": {
+      "label": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/"
+    }
   },
   "363-061": {
     "title": "Inclinaison du trait de fracture",
@@ -55,5 +64,135 @@
     "label": "Schéma original avec trois inclinaisons représentatives.",
     "credit": "Collège, 5e éd., p. 397–398",
     "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=397"
+  },
+  "093-061": {
+    "title": "Rachis lombaire, coupe axiale",
+    "file": "figures/rachis-axial-central.png",
+    "side": "back",
+    "alt": "Schéma axial. Le fragment discal pénètre dans le canal et refoule le sac dural.",
+    "label": "Schéma original du contact entre le fragment et le sac dural.",
+    "credit": "Collège, 5e éd., figure 5, p. 88",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=88"
+  },
+  "093-080": {
+    "title": "Rachis lombaire, coupe sagittale",
+    "file": "figures/rachis-sagittal.png",
+    "side": "back",
+    "alt": "Le sac dural contient les racines de la queue de cheval derrière les corps vertébraux.",
+    "label": "Schéma original des repères anatomiques à retrouver sur l’IRM.",
+    "credit": "Collège, 5e éd., figure 5, p. 87",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=87",
+    "examples": [
+      {
+        "file": "figures/irm-lombaire-sagittale.png",
+        "side": "front",
+        "alt": "IRM lombaire sagittale en niveaux de gris.",
+        "label": "Autre IRM sagittale pour repérer le sac dural derrière les corps vertébraux.",
+        "credit": "Jay Moore · Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Severe_herniation_of_L4-L5_disc.png",
+        "license": {
+          "label": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      }
+    ]
+  },
+  "95-C097": {
+    "title": "Orientation sur une coupe axiale lombaire",
+    "file": "figures/rachis-axial-droit.png",
+    "side": "back",
+    "alt": "En convention radiologique, le côté droit du patient est à gauche. Le fragment se situe derrière et à droite du disque.",
+    "label": "Schéma original pour repérer le côté de la hernie.",
+    "credit": "Collège, 5e éd., figure 4, p. 128",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=128"
+  },
+  "334-C051": {
+    "title": "Ce que le cliché montre au foyer de fracture",
+    "file": "figures/diaphyse-humerale.png",
+    "side": "back",
+    "alt": "Schéma avec un trait et un décalage entre les deux fragments de la diaphyse humérale.",
+    "label": "Exemple schématique d’une rupture corticale et d’un changement d’axe. L’ouverture cutanée se juge à l’examen.",
+    "credit": "Collège, 5e éd., figure 9, p. 384",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384",
+    "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384"
+  },
+  "334-C052": {
+    "title": "Fracture transversale de la diaphyse",
+    "file": "figures/diaphyse-humerale.png",
+    "side": "back",
+    "alt": "Le trait transversal interrompt la corticale et les deux fragments prennent des orientations différentes.",
+    "label": "Schéma original du trait transversal et de la rupture de la corticale.",
+    "credit": "Collège, 5e éd., figure 9, panneau J0, p. 384",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384",
+    "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384"
+  },
+  "361-15-20": {
+    "title": "Répartition des contusions du genou",
+    "file": "figures/contusions-compartiment-lateral.png",
+    "side": "back",
+    "alt": "Contusion antérieure du condyle fémoral latéral et contusion postérieure du plateau tibial latéral.",
+    "label": "Schéma original des zones de contusion à rechercher sur l’IRM.",
+    "credit": "Collège, 5e éd., figure 10, p. 321",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=321",
+    "examples": [
+      {
+        "file": "figures/irm-contusions-genou.jpg",
+        "side": "front",
+        "alt": "Coupe sagittale du genou portant deux flèches blanches.",
+        "label": "Autre IRM du genou. Les flèches sont celles de la publication.",
+        "credit": "Al Mohammad et Gharaibeh · Orthopedic Research and Reviews, 2024, figure 6",
+        "source": "https://doi.org/10.2147/ORR.S450336",
+        "license": {
+          "label": "CC BY-NC 3.0",
+          "url": "https://creativecommons.org/licenses/by-nc/3.0/"
+        }
+      }
+    ]
+  },
+  "361-16-11": {
+    "title": "Deux bandes dans l’échancrure du genou",
+    "file": "figures/double-lcp.png",
+    "side": "back",
+    "alt": "En coupe sagittale, un fragment du ménisque médial déplacé apparaît sous le ligament croisé postérieur.",
+    "label": "Schéma original de la coupe sagittale. Les flèches du texte désignent les repères sur la figure du Collège.",
+    "credit": "Collège, 5e éd., figure 15, p. 339",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=339"
+  },
+  "361-17-11": {
+    "title": "Espaces de la mortaise de cheville",
+    "file": "figures/mortaise-deux-espaces.png",
+    "side": "back",
+    "alt": "Repères de l’espace talomalléolaire médial et de l’espace entre tibia et fibula distale.",
+    "label": "Schéma original pour retrouver les deux espaces sur les radiographies.",
+    "credit": "Collège, 5e éd., figure 5, p. 352",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=352"
+  },
+  "carte-femur-5": {
+    "title": "Ostéosynthèse ou prothèse, repères du chapitre",
+    "file": "figures/col-femoral-reperes.png",
+    "side": "back",
+    "alt": "Les indications du chapitre dépendent de l’âge, de l’autonomie, de l’état général et du type de fracture.",
+    "label": "Synthèse graphique du texte du Collège. Les repères sont à individualiser.",
+    "credit": "Collège, 5e éd., indications, p. 402",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=402",
+    "referenceLabel": "Ouvrir les indications dans le Collège"
+  },
+  "364-029": {
+    "title": "Trajets des fractures selon Salter et Harris",
+    "file": "figures/salter-harris.png",
+    "side": "back",
+    "alt": "Cinq schémas de la physe. Les types I, II, III et IV traversent respectivement la physe seule, la physe et la métaphyse, la physe et l’épiphyse, puis les trois régions. Le type V correspond à une compression.",
+    "label": "Schéma original du trait ou de la compression par rapport à la physe.",
+    "credit": "Collège, 5e éd., p. 57",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=57"
+  },
+  "365-23": {
+    "title": "Pression et perfusion dans une loge musculaire",
+    "file": "figures/pression-loge.png",
+    "side": "back",
+    "alt": "Une loge à pression habituelle maintient sa perfusion. Quand la pression monte dans le fascia fermé, la perfusion diminue.",
+    "label": "Schéma original du mécanisme du syndrome des loges.",
+    "credit": "Collège, 5e éd., p. 435",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=435"
   }
 }

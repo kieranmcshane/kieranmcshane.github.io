@@ -55,13 +55,16 @@
           </figcaption>
         </figure>
         <section id="answer" aria-label="Verso" hidden></section>
-        <figure id="study-figure" hidden>
-          <a id="open-study-figure" target="_blank" rel="noopener" aria-label="Agrandir l’illustration"><img alt=""></a>
-          <figcaption>
-            <span id="study-figure-label"></span>
-            <small><a id="study-figure-source" target="_blank" rel="noopener noreferrer"></a> <a id="study-figure-license" target="_blank" rel="noopener noreferrer" hidden></a></small>
-          </figcaption>
-        </figure>
+        <div id="study-figures"></div>
+        <template id="figure-template">
+          <figure class="study-figure">
+            <a class="open-study-figure" target="_blank" rel="noopener" aria-label="Agrandir l’illustration"><img alt=""></a>
+            <figcaption>
+              <span class="study-figure-label"></span>
+              <small><a class="study-figure-source" target="_blank" rel="noopener noreferrer"></a> <a class="study-figure-license" target="_blank" rel="noopener noreferrer" hidden></a></small>
+            </figcaption>
+          </figure>
+        </template>
         <details id="sources">
           <summary>Sources de la carte</summary>
           <ul id="source-list"></ul>
