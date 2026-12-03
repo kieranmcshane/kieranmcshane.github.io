@@ -41,7 +41,17 @@
     "credit": "Collège, 5e éd., figure 8, p. 365",
     "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=365",
     "reference": "../edn-361/#proposition-18-base-5",
-    "referenceLabel": "Ouvrir la radiographie avec son masque"
+    "referenceLabel": "Ouvrir la radiographie avec son masque",
+    "examples": [
+      {
+        "file": "figures/cheville-fracture-luxation-recto.svg",
+        "side": "front",
+        "alt": "Radiographies de cheville droite de face et de profil. Deux flèches désignent les zones à analyser.",
+        "label": "Radiographies de face et de profil avec légendes masquées.",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=365",
+        "credit": "Collège, 5e éd., fig. 8, p. 365"
+      }
+    ]
   },
   "carte-femur-4": {
     "title": "Hanche droite de face",
@@ -197,7 +207,7 @@
     "title": "Fragment du tibia distal",
     "file": "figures/364-tillaux.png",
     "side": "front",
-    "alt": "Radiographie de cheville de face montrant un fragment au bord latéral de l’épiphyse tibiale distale.",
+    "alt": "Radiographie de cheville de face.",
     "label": "Repère le fragment et son point de départ.",
     "credit": "Collège, 5e éd., p. 68, fig. 21",
     "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68"
@@ -255,14 +265,14 @@
     "side": "back",
     "alt": "Le sac dural contient les racines de la queue de cheval derrière les corps vertébraux.",
     "label": "Schéma original des repères anatomiques à retrouver sur l’IRM.",
-    "credit": "Collège, 5e éd., figure 5, p. 87",
-    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=87",
+    "credit": "Collège, 5e éd., figure 5, p. 88",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=88",
     "examples": [
       {
         "file": "figures/irm-lombaire-sagittale.png",
         "side": "front",
         "alt": "IRM lombaire sagittale en niveaux de gris.",
-        "label": "Autre IRM sagittale pour repérer le sac dural derrière les corps vertébraux.",
+        "label": "IRM lombaire en coupe sagittale T2.",
         "credit": "Jay Moore · Wikimedia Commons",
         "source": "https://commons.wikimedia.org/wiki/File:Severe_herniation_of_L4-L5_disc.png",
         "license": {
@@ -270,7 +280,9 @@
           "url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       }
-    ]
+    ],
+    "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=88",
+    "referenceLabel": "Ouvrir l’IRM du Collège · fig. 5, p. 88"
   },
   "95-C097": {
     "title": "Orientation sur une coupe axiale lombaire",
@@ -517,21 +529,41 @@
   },
   "093-025": {
     "title": "IRM sagittale du rachis",
-    "file": "figures/irm-sagittale-93.png",
+    "file": "figures/irm-sagittale-93-recto.svg",
     "side": "front",
-    "alt": "Coupe sagittale du rachis portant deux flèches.",
-    "label": "Coupe sagittale, figure 3 du Collège.",
+    "alt": "Coupe sagittale du rachis. Deux flèches désignent les zones à analyser, avec leurs légendes masquées.",
+    "label": "Coupe sagittale avec légendes masquées.",
     "credit": "Collège, 5e éd., p. 81",
-    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=81"
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=81",
+    "examples": [
+      {
+        "file": "figures/irm-sagittale-93.png",
+        "side": "back",
+        "alt": "La figure identifie la fracture vertébrale et la moelle épinière.",
+        "label": "Coupe sagittale avec les légendes de la fracture et de la moelle.",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=81",
+        "credit": "Collège, 5e éd., p. 81"
+      }
+    ]
   },
   "093-026": {
     "title": "Repères sur une IRM sagittale",
-    "file": "figures/irm-sagittale-93.png",
+    "file": "figures/irm-sagittale-93-recto.svg",
     "side": "front",
-    "alt": "Coupe sagittale du rachis portant deux flèches.",
-    "label": "Coupe sagittale, figure 3 du Collège.",
+    "alt": "Coupe sagittale du rachis. Deux flèches désignent les zones à analyser, avec leurs légendes masquées.",
+    "label": "Coupe sagittale avec légendes masquées.",
     "credit": "Collège, 5e éd., p. 81",
-    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=81"
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=81",
+    "examples": [
+      {
+        "file": "figures/irm-sagittale-93.png",
+        "side": "back",
+        "alt": "La figure identifie la fracture vertébrale et la moelle épinière.",
+        "label": "Coupe sagittale avec les légendes de la fracture et de la moelle.",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=81",
+        "credit": "Collège, 5e éd., p. 81"
+      }
+    ]
   },
   "093-060": {
     "title": "Coupe axiale T2 lombaire",
