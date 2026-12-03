@@ -341,5 +341,14 @@
     "label": "Coupe axiale T2, figure 5 du Collège.",
     "credit": "Collège, 5e éd., p. 88",
     "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=88"
+  },
+  "362-005": {
+    "title": "Infection du site opératoire du coude",
+    "file": "figures/362-infection-osteosynthese.png",
+    "side": "back",
+    "alt": "Cicatrice opératoire du coude rouge et gonflée, avec des points de suture et un écoulement visible.",
+    "label": "Coude à J10 après ostéosynthèse. La cicatrice est inflammatoire et présente un écoulement purulent.",
+    "credit": "Collège d’orthopédie, 5e éd., figure 7, p. 382",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=382"
   }
 }
