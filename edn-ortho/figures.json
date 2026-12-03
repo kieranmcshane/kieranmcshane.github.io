@@ -272,7 +272,13 @@
   "156-046": {
     "title": "Photographie clinique du gros orteil",
     "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=153",
-    "referenceLabel": "Ouvrir la photographie du Collège · fig. 6, p. 153"
+    "referenceLabel": "Ouvrir la photographie du Collège · fig. 6, p. 153",
+    "file": "figures/orteil-156.png",
+    "side": "front",
+    "alt": "Photographie du gros orteil montrant une lésion arrondie près de son extrémité.",
+    "label": "Photographie du gros orteil, figure 6 du Collège.",
+    "credit": "Collège, 5e éd., p. 153",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=153"
   },
   "54-054": {
     "title": "Orientation diagnostique de la boiterie",
@@ -308,5 +314,32 @@
     "title": "Flèches sagittales d’une hypercyphose",
     "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=34",
     "referenceLabel": "Ouvrir la figure du Collège · fig. 27, p. 34"
+  },
+  "093-025": {
+    "title": "IRM sagittale du rachis",
+    "file": "figures/irm-sagittale-93.png",
+    "side": "front",
+    "alt": "Coupe sagittale du rachis portant deux flèches.",
+    "label": "Coupe sagittale, figure 3 du Collège.",
+    "credit": "Collège, 5e éd., p. 81",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=81"
+  },
+  "093-026": {
+    "title": "Repères sur une IRM sagittale",
+    "file": "figures/irm-sagittale-93.png",
+    "side": "front",
+    "alt": "Coupe sagittale du rachis portant deux flèches.",
+    "label": "Coupe sagittale, figure 3 du Collège.",
+    "credit": "Collège, 5e éd., p. 81",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=81"
+  },
+  "093-060": {
+    "title": "Coupe axiale T2 lombaire",
+    "file": "figures/irm-axiale-93.png",
+    "side": "front",
+    "alt": "Coupe axiale T2 d’une IRM du rachis lombaire.",
+    "label": "Coupe axiale T2, figure 5 du Collège.",
+    "credit": "Collège, 5e éd., p. 88",
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=88"
   }
 }
