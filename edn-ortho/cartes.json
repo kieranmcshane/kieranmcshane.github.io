@@ -13868,7 +13868,7 @@
         "rank": "B",
         "front": "Quel mécanisme et quelles lésions typiques évoquent une fracture de cheville supra-syndesmotique ?",
         "back": [
-          "Mécanisme d’abduction et d’éversion. Trait fibulaire situé au-dessus de la syndesmose, souvent oblique.",
+          "Mécanisme d’abduction et d’éversion. Trait fibulaire oblique court, situé au-dessus de la syndesmose et souvent comminutif.",
           "Atteinte de la syndesmose avec diastasis. Au versant médial, fracture malléolaire transversale ou rupture du ligament collatéral médial."
         ],
         "sources": [
@@ -13961,7 +13961,7 @@
         "front": "Quelle orientation initiale impose une fracture ouverte de cheville ou une ischémie aiguë du pied en aval d’une fracture déplacée ?",
         "back": [
           "Fracture ouverte : avis chirurgical urgent et antibioprophylaxie dès la prise en charge. Vérifier le statut vaccinal et adapter la prévention du tétanos à la plaie et au statut.",
-          "Ischémie aiguë du pied : prise en charge pluridisciplinaire et chirurgicale urgente. Le bilan ne doit pas retarder la reperfusion."
+          "Ischémie aiguë du pied : prise en charge pluridisciplinaire et chirurgicale urgente. Le bilan ne doit pas retarder la reperfusion. Le Collège prévoit l’imagerie vasculaire sur table opératoire."
         ],
         "sources": [
           {
@@ -14122,7 +14122,7 @@
       {
         "id": "361-18-21",
         "rank": "B",
-        "front": "Après prise en charge initiale d’une fracture bimalléolaire, quelles complications infectieuses, mécaniques et thromboemboliques précoces faut-il surveiller ?",
+        "front": "Après prise en charge initiale d’une fracture bimalléolaire, quelles complications secondaires infectieuses, mécaniques et thromboemboliques faut-il surveiller ?",
         "back": [
           "Arthrite septique, notamment après fracture ouverte ou abord chirurgical.",
           "Déplacement secondaire si la stabilisation est insuffisante.",
