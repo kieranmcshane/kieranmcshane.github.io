@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Orthopédie · Masques de relecture</title>
+  <link rel="stylesheet" href="../style.css?v=a671a76c05e8337e">
+  <script src="masques.js" defer></script>
+  <style>
+    nav { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin-block: 1rem; }
+    section > h2 { margin: 1.65rem 0 .45rem; }
+    article { background: var(--surface); padding: clamp(.65rem, 3vw, 1rem); border: 1px solid var(--line); border-radius: .6rem; margin: .85rem 0; }
+    article > h3 { margin: 0 0 .45rem; font-size: 1.05rem; }
+    .planche { position: relative; margin: .65rem 0; overflow: hidden; }
+    .planche img { display: block; width: 100%; height: auto; }
+    .planche [data-mask] { position: absolute; inset: 0; pointer-events: none; }
+    .planche > .cover { inset: auto; background: #ff7e7e; }
+    .planche > .left { top: 1.7%; height: 7.8%; left: .35%; width: 50.95%; }
+    .planche > .right { top: 1.7%; height: 7.8%; left: 51.25%; width: 48.4%; }
+    .planche > .tendon { left: 76.04712%; top: 68.81919%; width: 13.08901%; height: 3.50554%; background: #f09ac2; border: 1px solid #963a6b; }
+    .planche > .doublon { left: 7.85340%; top: 60.14760%; width: 20.54974%; height: 7.56458%; background: #e8bc78; border: 1px solid #96662d; }
+    select { width: fit-content; max-width: 100%; }
+    .toggle-mask { background: var(--accent); color: white; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="../objectifs/">Revenir aux objectifs</a> · <a href="../captures/">Captures et figures</a></p>
+    <header>
+      <h1>Masques de relecture</h1>
+      <p>Vérifie ce que le recto cache et ce que le verso révèle. Les réglages s’appliquent à l’aperçu dans cette page.</p>
+    </header>
+    <nav aria-label="Aller aux masques">
+      <a href="#cheville">361 · Cheville</a>
+      <a href="#enfant">364 · Fractures de l’enfant</a>
+      <a href="#coiffe">361 · Coiffe des rotateurs</a>
+      <a href="#modele">Éditer un masque dans Anki</a>
+    </nav>
+
+    <section id="cheville">
+      <h2>361 · Trois occlusions existantes de la cheville</h2>
+      <p>Le rectangle rose indique la zone interrogée. Le verso révèle cette zone et garde les autres légendes couvertes.</p>
+      <article data-demo id="rectangle">
+        <h3>Ajuster la largeur du rectangle</h3>
+        <label for="rect-mode">Rectangle</label>
+        <select id="rect-mode">
+          <option value="recto">Initial</option>
+          <option value="adjusted">Élargi</option>
+        </select>
+        <p>Choisis « Élargi » pour couvrir toute la légende en gardant la flèche visible.</p>
+        <div class="planche">
+          <img src="../captures/media/f1ed455c47091a8f74679dff.png" width="1000" height="550" alt="Radiographies de la cheville de face et de profil.">
+          <img src="../captures/media/b333d2d2854098dba97a87e4.svg" data-mask="recto" width="1000" height="550" alt="">
+          <img src="rectangle-ajuste.svg" data-mask="adjusted" width="1000" height="550" alt="" hidden>
+          <img src="../captures/media/1548c2ab30034d116f82e4ac.svg" data-mask="answer" width="1000" height="550" alt="" hidden>
+        </div>
+        <button class="toggle-mask" type="button" aria-controls="reponse-cheville-1" aria-expanded="false">Afficher le verso</button>
+        <p id="reponse-cheville-1" hidden>Diastasis tibiofibulaire distal.</p>
+      </article>
+      <article data-demo>
+        <h3>Deuxième légende de la vue de face</h3>
+        <div class="planche">
+          <img src="../captures/media/f1ed455c47091a8f74679dff.png" width="1000" height="550" alt="Radiographies de la cheville de face et de profil.">
+          <img src="../captures/media/e83fb778f0d897f466121a06.svg" data-mask="recto" width="1000" height="550" alt="">
+          <img src="../captures/media/ae0f1ce69598f51181aae2c7.svg" data-mask="answer" width="1000" height="550" alt="" hidden>
+        </div>
+        <button class="toggle-mask" type="button" aria-controls="reponse-cheville-2" aria-expanded="false">Afficher le verso</button>
+        <p id="reponse-cheville-2" hidden>Diastasis talotibial.</p>
+      </article>
+      <article data-demo>
+        <h3>Légende de la vue de profil</h3>
+        <div class="planche">
+          <img src="../captures/media/f1ed455c47091a8f74679dff.png" width="1000" height="550" alt="Radiographies de la cheville de face et de profil.">
+          <img src="../captures/media/caf10b4b8b2843c58b3eec06.svg" data-mask="recto" width="1000" height="550" alt="">
+          <img src="../captures/media/379d128f6c9a21827e8abe33.svg" data-mask="answer" width="1000" height="550" alt="" hidden>
+        </div>
+        <button class="toggle-mask" type="button" aria-controls="reponse-cheville-3" aria-expanded="false">Afficher le verso</button>
+        <p id="reponse-cheville-3" hidden>Fracture postérieure du pilon tibial.</p>
+      </article>
+      <p><a href="../?items=361#361-17-11">Carte sur les deux diastasis</a> · <a href="../../edn-361/#proposition-18-base-5">Exercice masqué sur la fracture-luxation</a></p>
+    </section>
+
+    <section id="enfant">
+      <h2>364 · Deux occlusions existantes de radiographies</h2>
+      <article data-demo>
+        <h3>Vues de l’avant-bras</h3>
+        <label for="enfant-mode">Titre à masquer</label>
+        <select id="enfant-mode">
+          <option value="recto">Les deux titres · masque existant</option>
+          <option value="left">Le titre de gauche</option>
+          <option value="right">Le titre de droite</option>
+        </select>
+        <div class="planche">
+          <img src="../captures/media/e63bd810bdbe2afc74fa35ae.png" width="2194" height="530" alt="Deux radiographies comparatives de l’avant-bras.">
+          <img src="../captures/media/50446dafc57f5025ad20f231.svg" data-mask="recto" width="2194" height="530" alt="">
+          <img src="../captures/media/1240500d9fd2d55aa718e1c8.svg" data-mask="answer" width="2194" height="530" alt="" hidden>
+          <span class="cover left" data-mask="left" hidden aria-hidden="true"></span>
+          <span class="cover right" data-mask="right" hidden aria-hidden="true"></span>
+        </div>
+        <button class="toggle-mask" type="button" aria-controls="reponse-enfant-1" aria-expanded="false">Afficher le verso</button>
+        <p id="reponse-enfant-1" hidden>Incurvation plastique et fracture en bois vert. <a href="../?items=364#364-003">Carte sur l’incurvation</a> · <a href="../?items=364#364-004">Carte sur le bois vert</a></p>
+      </article>
+      <article data-demo>
+        <h3>Vues du poignet et du bras</h3>
+        <div class="planche">
+          <img src="../captures/media/91d6f8ed3f164cbdb1a7ddc3.png" width="1938" height="1132" alt="Radiographies du poignet et du membre supérieur.">
+          <img src="../captures/media/8db736df3f1e2fd290f59dec.svg" data-mask="recto" width="1938" height="1132" alt="">
+          <img src="../captures/media/37c9d7f6779bba7ed6df93a0.svg" data-mask="answer" width="1938" height="1132" alt="" hidden>
+        </div>
+        <button class="toggle-mask" type="button" aria-controls="reponse-enfant-2" aria-expanded="false">Afficher le verso</button>
+        <p id="reponse-enfant-2" hidden><a href="../?items=364#364-005">Carte sur la motte de beurre</a> · <a href="../?items=364#364-016">Carte sur la suspicion de maltraitance</a></p>
+      </article>
+    </section>
+
+    <section id="coiffe">
+      <h2>361 · Proposition de rang B sur la coiffe</h2>
+      <article data-demo>
+        <h3>Quel tendon indique la flèche du masque rose&nbsp;?</h3>
+        <p>Quel résultat au test de Gerber fait rechercher une atteinte de ce tendon&nbsp;?</p>
+        <div class="planche">
+          <img src="coiffe.png" width="764" height="542" alt="Schéma de la coiffe avec une flèche vers le tendon interrogé.">
+          <span class="cover tendon" data-mask="recto" aria-hidden="true"></span>
+          <span class="cover doublon" data-mask="recto" aria-hidden="true"></span>
+        </div>
+        <button class="toggle-mask" type="button" aria-controls="reponse-coiffe" aria-expanded="false">Afficher le verso</button>
+        <div id="reponse-coiffe" hidden>
+          <p>Le tendon du subscapulaire. Le test de Gerber est déficitaire si le patient ne parvient pas à décoller la main du bas du dos ou à la garder décollée après un placement passif.</p>
+          <p><a href="../?items=361#361-14-26">Carte 361-14-26</a> · <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=301">Collège, p. 301</a> · <a href="https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=302">p. 302</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section id="modele">
+      <h2>Éditer un masque avec le greffon MEA</h2>
+      <p><strong>EDN – Masques importés (MEA)</strong> est la version adaptée d’Image Occlusion Enhanced qui ouvre les notes <strong>Format MEA Occlusion</strong> en mode édition. Le test du 22 novembre a porté sur une copie de cinq cartes.</p>
+      <ol>
+        <li>Dans <strong>Parcourir</strong>, recherche <code>note:&quot;Format MEA Occlusion&quot;</code> et sélectionne une carte. Clique sur le bouton orange à droite de <strong>fx</strong>. La fenêtre doit afficher <strong>Editing Mode</strong>.</li>
+        <li>Avec le pointeur noir, fais glisser le rectangle ou tire une poignée pour le redimensionner. Les flèches du clavier déplacent aussi la forme sélectionnée.</li>
+        <li>Dans le profil d’essai, laisse <strong>Type</strong> sur <strong>Don’t Change</strong>, puis clique sur <strong>Edit Cards</strong>. Vérifie dans <strong>Aperçu</strong> les rectos et versos des cartes qui partagent le masque.</li>
+      </ol>
+      <p><code>Original Mask</code> contient le dessin repris par l’éditeur. <code>Question Mask</code> et <code>Answer Mask</code> servent à l’affichage du recto et du verso. <a href="https://github.com/glutanimate/image-occlusion-enhanced/blob/main/src/image_occlusion_enhanced/editor.py">Commandes de l’éditeur d’origine</a></p>
+    </section>
+  </main>
+</body>
+</html>
