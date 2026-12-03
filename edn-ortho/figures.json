@@ -56,7 +56,17 @@
     "license": {
       "label": "CC BY 3.0",
       "url": "https://creativecommons.org/licenses/by/3.0/"
-    }
+    },
+    "examples": [
+      {
+        "file": "figures/poignet-pouteau-colles.png",
+        "side": "front",
+        "alt": "Radiographies du poignet de face et de profil.",
+        "label": "Clichés de face et de profil.",
+        "credit": "Collège, 5e éd., p. 409",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=409"
+      }
+    ]
   },
   "363-061": {
     "title": "Inclinaison du trait de fracture",
@@ -74,7 +84,17 @@
     "alt": "Schéma axial. Le fragment discal pénètre dans le canal et refoule le sac dural.",
     "label": "Schéma original du contact entre le fragment et le sac dural.",
     "credit": "Collège, 5e éd., figure 5, p. 88",
-    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=88"
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=88",
+    "examples": [
+      {
+        "file": "figures/irm-axiale-93.png",
+        "side": "front",
+        "alt": "Coupe axiale T2 de l’IRM lombaire.",
+        "label": "Coupe axiale à analyser.",
+        "credit": "Collège, 5e éd., p. 88",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=88"
+      }
+    ]
   },
   "093-080": {
     "title": "Rachis lombaire, coupe sagittale",
@@ -108,7 +128,17 @@
     "credit": "Collège, 5e éd., figure 4, p. 128",
     "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=128",
     "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=128",
-    "referenceLabel": "Ouvrir l’IRM du Collège · fig. 4, p. 128"
+    "referenceLabel": "Ouvrir l’IRM du Collège · fig. 4, p. 128",
+    "examples": [
+      {
+        "file": "figures/irm-axiale-95.png",
+        "side": "front",
+        "alt": "Coupe axiale T2 du rachis lombaire.",
+        "label": "Coupe axiale à analyser.",
+        "credit": "Collège, 5e éd., p. 128",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=128"
+      }
+    ]
   },
   "334-C051": {
     "title": "Ce que le cliché montre au foyer de fracture",
@@ -118,7 +148,17 @@
     "label": "Exemple schématique d’une rupture corticale et d’un changement d’axe. L’ouverture cutanée se juge à l’examen.",
     "credit": "Collège, 5e éd., figure 9, p. 384",
     "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384",
-    "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384"
+    "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384",
+    "examples": [
+      {
+        "file": "figures/humerus-cliche-initial.png",
+        "side": "front",
+        "alt": "Radiographie de l’humérus.",
+        "label": "Radiographie initiale.",
+        "credit": "Collège, 5e éd., p. 384",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384"
+      }
+    ]
   },
   "334-C052": {
     "title": "Fracture transversale de la diaphyse",
@@ -128,7 +168,17 @@
     "label": "Schéma original du trait transversal et de la rupture de la corticale.",
     "credit": "Collège, 5e éd., figure 9, panneau J0, p. 384",
     "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384",
-    "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384"
+    "reference": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384",
+    "examples": [
+      {
+        "file": "figures/humerus-cliche-initial.png",
+        "side": "front",
+        "alt": "Radiographie de l’humérus.",
+        "label": "Radiographie initiale.",
+        "credit": "Collège, 5e éd., p. 384",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=384"
+      }
+    ]
   },
   "361-15-20": {
     "title": "Répartition des contusions du genou",
@@ -160,7 +210,17 @@
     "alt": "En coupe sagittale, un fragment du ménisque médial déplacé apparaît sous le ligament croisé postérieur.",
     "label": "Schéma original de la coupe sagittale. Les flèches du texte désignent les repères sur la figure du Collège.",
     "credit": "Collège, 5e éd., figure 15, p. 339",
-    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=339"
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=339",
+    "examples": [
+      {
+        "file": "../edn-361/figures/genou-anse-de-seau.png",
+        "side": "front",
+        "alt": "Coupes sagittale et frontale d’une IRM du genou. Sur la coupe sagittale, des flèches bleue et jaune désignent deux structures.",
+        "label": "Coupes sagittale et frontale du genou.",
+        "credit": "Collège, 5e éd., p. 339",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=339"
+      }
+    ]
   },
   "361-17-11": {
     "title": "Espaces de la mortaise de cheville",
@@ -169,7 +229,17 @@
     "alt": "Repères de l’espace talomalléolaire médial et de l’espace entre tibia et fibula distale.",
     "label": "Schéma original pour retrouver les deux espaces sur les radiographies.",
     "credit": "Collège, 5e éd., figure 5, p. 352",
-    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=352"
+    "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=352",
+    "examples": [
+      {
+        "file": "../edn-361/figures/cheville-entorse-grave.png",
+        "side": "front",
+        "alt": "Deux radiographies de cheville A et B. Deux flèches désignent les zones à examiner sur A et une flèche la zone à examiner sur B.",
+        "label": "Clichés A et B, dont la vue de mortaise B.",
+        "credit": "Collège, 5e éd., p. 352",
+        "source": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=352"
+      }
+    ]
   },
   "carte-femur-5": {
     "title": "Ostéosynthèse ou prothèse, repères du chapitre",

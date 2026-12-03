@@ -272,7 +272,9 @@ async function start() {
   try {
     const [response, illustrations] = await Promise.all([
       fetch("cartes.json"),
-      fetch("figures.json").then((response) => response.ok ? response.json() : {}).catch(() => ({})),
+      fetch("figures.json", { cache: "no-cache" })
+        .then((response) => response.ok ? response.json() : {})
+        .catch(() => ({})),
     ]);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.text();
