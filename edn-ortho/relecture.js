@@ -49,8 +49,14 @@ function sourceLink(source) {
   return li;
 }
 
+// This additive release keeps the previous storage keys for unchanged cards.
+const addedReviewCards = new Set(["364-067", "364-068", "364-069", "364-070", "365-51"]);
+
 function reviewKey(card) {
-  return `edn-ortho-feedback:${reviewRevision}:${card.id}`;
+  const revision = reviewRevision === "b81b100915c77853" && !addedReviewCards.has(card.id)
+    ? "73075adc19db358c"
+    : reviewRevision;
+  return `edn-ortho-feedback:${revision}:${card.id}`;
 }
 
 function showReview(card) {

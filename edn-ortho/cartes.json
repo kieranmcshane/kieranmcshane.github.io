@@ -16826,6 +16826,80 @@
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=62"
           }
         ]
+      },
+      {
+        "id": "364-067",
+        "rank": "B",
+        "front": "Quelles incidences demander si une fracture du condyle latéral du coude reste suspectée chez l’enfant ?",
+        "back": [
+          "Faire des radiographies du coude de face et de profil. Des incidences obliques peuvent aider si le trait est douteux ou peu déplacé."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 65",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=65"
+          },
+          {
+            "label": "Royal Children’s Hospital · Imagerie du condyle latéral",
+            "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Lateral_condyle_fracture_of_the_humerus_-_Emergency_Department/"
+          }
+        ]
+      },
+      {
+        "id": "364-068",
+        "rank": "A",
+        "front": "Quel fragment osseux est arraché et par quel ligament dans une fracture de Tillaux ?",
+        "back": [
+          "Le tubercule antérolatéral du tibia distal, par traction du ligament tibiofibulaire antéro-inférieur."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 68",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68"
+          }
+        ]
+      },
+      {
+        "id": "364-069",
+        "rank": "A",
+        "front": "Quels mécanismes correspondent aux formes Salter III et IV de Mc Farland décrites par le Collège ?",
+        "back": [
+          "Salter III en valgus, par arrachement de la malléole médiale.",
+          "Salter IV en varus, par impaction de la malléole médiale."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 67",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=67"
+          },
+          {
+            "label": "Collège, 5e édition, p. 68",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68"
+          }
+        ]
+      },
+      {
+        "id": "364-070",
+        "rank": "B",
+        "front": "Comment dépister un arrêt de croissance après une fracture de la physe du tibia distal chez l’enfant ?",
+        "back": [
+          "Programmer un contrôle orthopédique clinique et radiographique après consolidation. Surveiller l’axe de la cheville et rechercher une fermeture prématurée de la physe ou un pont osseux.",
+          "Le Royal Children’s Hospital propose un contrôle radiographique à 6–9 mois. Le calendrier relève de l’équipe qui assure le suivi."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 58",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=58"
+          },
+          {
+            "label": "Collège, 5e édition, p. 68",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68"
+          },
+          {
+            "label": "Royal Children’s Hospital · Surveillance de la physe distale du tibia",
+            "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/ankle_outpatients/"
+          }
+        ]
       }
     ]
   },
@@ -17604,6 +17678,29 @@
           {
             "label": "Collège, 5e édition, p. 433",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=433"
+          }
+        ]
+      },
+      {
+        "id": "365-51",
+        "rank": "A",
+        "front": "Quelles consignes écrites remettre au patient après la pose d’un plâtre ou d’une résine ?",
+        "back": [
+          "Rappeler l’entretien de la contention, l’appui et les mouvements autorisés, ainsi que les modalités du contrôle prévu.",
+          "Préciser les signes d’alerte et où consulter en urgence s’ils apparaissent."
+        ],
+        "sources": [
+          {
+            "label": "Collège, 5e édition, p. 432",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=432"
+          },
+          {
+            "label": "Collège, 5e édition, p. 433",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=433"
+          },
+          {
+            "label": "Collège, 5e édition, p. 438",
+            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=438"
           }
         ]
       }
