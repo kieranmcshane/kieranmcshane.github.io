@@ -29,6 +29,40 @@ let matching = [];
 let position = 0;
 let linkedItems = [];
 
+const relatedCards = {
+  "156-040": [
+    "156-039"
+  ],
+  "200-023": [
+    "156-049"
+  ],
+  "334-C087": [
+    "093-038",
+    "093-039"
+  ],
+  "362-042": [
+    "362-010"
+  ],
+  "364-055": [
+    "364-054"
+  ],
+  "365-16": [
+    "365-15"
+  ],
+  "365-31": [
+    "365-18",
+    "199-010",
+    "199-017"
+  ],
+  "365-40": [
+    "365-41"
+  ],
+  "365-49": [
+    "365-29",
+    "365-30"
+  ]
+};
+
 const searchable = (text) => text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 const fragment = (card) => "#" + encodeURIComponent(card.id);
 
@@ -231,6 +265,17 @@ function showCard({ updateUrl = false, focus = false } = {}) {
   answerIllustrations.hidden = !backFigures.length;
   setAnswer(false);
   showReview(card);
+  const related = (relatedCards[card.id] ?? []).map((id) => allCards.find((entry) => entry.id === id)).filter(Boolean);
+  byId("related").hidden = !related.length;
+  byId("related-list").replaceChildren(...related.map((entry) => {
+    const li = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = fragment(entry);
+    link.textContent = `${entry.id} · ${entry.front}`;
+    li.append(link);
+    return li;
+  }));
+  byId("related").open = false;
   byId("source-list").replaceChildren(...card.sources.map(sourceLink));
   byId("sources").open = false;
   previous.disabled = position === 0;
