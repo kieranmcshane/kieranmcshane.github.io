@@ -16751,16 +16751,12 @@
         "rank": "A",
         "front": "Quel diagnostic osseux peut être évoqué devant une douleur élective sur la malléole latérale chez l’enfant après varus ?",
         "back": [
-          "Une lésion de la physe, dont un décollement Salter I de la fibula, fait partie des diagnostics possibles. Une entorse ligamentaire est également fréquente ; l’examen et l’imagerie éventuelle orientent le diagnostic."
+          "Un traumatisme en varus peut léser le cartilage de croissance de la malléole latérale, notamment avec un décollement Salter I de la fibula. Une entorse ligamentaire pure est également fréquente ; le Collège décrit aussi un Salter II du tibia."
         ],
         "sources": [
           {
             "label": "Collège, 5e édition, p. 67",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=67"
-          },
-          {
-            "label": "Boutis et al., JAMA Pediatrics 2016, lésions latérales à radiographie négative",
-            "url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2478058"
           }
         ]
       },
@@ -17412,17 +17408,12 @@
         "rank": "A",
         "front": "Quels signes précoces font suspecter un syndrome des loges aigu ?",
         "back": [
-          "Une douleur disproportionnée ou croissante, notamment à l’étirement passif des muscles, associée à une loge tendue.",
-          "Des troubles sensitifs ou moteurs peuvent apparaître."
+          "Une douleur post-traumatique qui ne cède pas aux antalgiques de classe I doit faire suspecter un syndrome des loges. Après retrait du plâtre, rechercher des muscles tendus et douloureux, avec douleur à la mobilisation et à l’étirement passif ; des troubles sensitifs ou moteurs peuvent apparaître."
         ],
         "sources": [
           {
             "label": "Collège, 5e édition, p. 435",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=435"
-          },
-          {
-            "label": "BOAST 2025",
-            "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html"
           }
         ]
       },
@@ -17446,16 +17437,12 @@
         "rank": "B",
         "front": "Quel est le rôle de la mesure de pression dans un syndrome des loges suspecté ?",
         "back": [
-          "Elle peut aider lorsque l’examen clinique est difficile ou équivoque. Une présentation clinique évidente impose une prise en charge urgente sans attendre la mesure."
+          "Mesurer la pression de chaque loge, car une seule peut être atteinte. Le Collège considère la mesure positive au-dessus d’environ 30 mmHg."
         ],
         "sources": [
           {
             "label": "Collège, 5e édition, p. 436",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=436"
-          },
-          {
-            "label": "BOAST 2025",
-            "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html"
           }
         ]
       },
@@ -17535,17 +17522,12 @@
         "rank": "B",
         "front": "Quelle prise en charge initiale organiser si une thrombose veineuse est suspectée sous plâtre ?",
         "back": [
-          "Faire évaluer rapidement le patient et obtenir un écho-Doppler veineux ; adapter la contention si nécessaire pour examiner le membre.",
-          "Ne pas attendre systématiquement la confirmation pour anticoaguler : chez l’adulte avec TVP probable et échographie indisponible dans les 4 heures, NICE recommande un traitement anticoagulant curatif transitoire après prélèvement des D-dimères, avec échographie dans les 24 heures ; décision médicale selon contre-indications et protocole."
+          "Retirer la contention circulaire et rechercher la thrombose par écho-Doppler veineux. Pour le membre inférieur, le signe de Homans ne se recherche qu’après retrait de la contention. La contention peut être relayée par une attelle et une anticoagulation curative mise en route. En cas de doute d’embolie pulmonaire, réaliser un angioscanner."
         ],
         "sources": [
           {
             "label": "Collège, 5e édition, p. 433",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=433"
-          },
-          {
-            "label": "NICE NG158, recommandations 1.1.3–1.1.5",
-            "url": "https://www.nice.org.uk/guidance/NG158/chapter/recommendations"
           }
         ]
       },
@@ -17605,18 +17587,12 @@
         "rank": "B",
         "front": "Quelle est la conduite à tenir en cas de suspicion de syndrome des loges aigu sous contention ?",
         "back": [
-          "Libérer immédiatement la contention circulaire et demander un avis orthopédique urgent.",
-          "Réévaluer sans délai la douleur, les loges et l’examen neurovasculaire. Une mesure de pression peut aider si l’examen est équivoque ou difficile.",
-          "Le diagnostic retenu impose une fasciotomie en urgence. Une mesure de pression ne doit pas différer la prise en charge d’un tableau clinique évident."
+          "Retirer la contention pour permettre l’examen des muscles. Le syndrome des loges est une urgence : mesurer la pression de chaque loge et ouvrir chirurgicalement la loge incriminée. Le Collège indique une mesure positive au-dessus d’environ 30 mmHg."
         ],
         "sources": [
           {
             "label": "Collège, p. 435–436",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=435"
-          },
-          {
-            "label": "British Orthopaedic Association, 2025",
-            "url": "https://www.boa.ac.uk/resource/boast-10-pdf.html"
           }
         ]
       },
@@ -17652,10 +17628,6 @@
           {
             "label": "SFMU et SFMV, 2024, R1.1.1 et R1.1.2",
             "url": "https://www.sfmu.org/upload/consensus/RPP2024_prevention_antithrombotique_urgence.pdf#page=3"
-          },
-          {
-            "label": "Essai CASTING, 2024",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/38368901/"
           }
         ]
       },
@@ -17869,23 +17841,14 @@
       {
         "id": "365-52",
         "rank": "A",
-        "front": "En cas de suspicion de syndrome de la loge antérieure de la jambe, où tester la sensibilité du nerf fibulaire profond ?",
+        "front": "Une hypoesthésie et des pouls distaux palpables excluent-ils un syndrome des loges de la jambe ?",
         "back": [
-          "Entre le gros orteil et le deuxième orteil, dans le premier espace interdigital dorsal.",
-          "Une hypoesthésie à cet endroit est un signe possible. La douleur disproportionnée et l’étirement passif douloureux restent des signes d’alerte, même si la sensibilité est conservée."
+          "Non. Des hypoesthésies dans un territoire nerveux périphérique ou des déficits moteurs peuvent apparaître. Les pouls distaux sont souvent perceptibles ; leur abolition fait rechercher une ischémie artérielle."
         ],
         "sources": [
           {
             "label": "Collège, 5e éd., p. 435–436",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=435"
-          },
-          {
-            "label": "AO Surgery Reference · syndrome des loges de la jambe",
-            "url": "https://surgeryreference.aofoundation.org/cmf/reconstruction/further-reading/compartment-syndrome-in-the-leg"
-          },
-          {
-            "label": "Manning et al. · innervation de la première commissure",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/32196762/"
           }
         ]
       }
