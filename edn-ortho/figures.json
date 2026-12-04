@@ -409,7 +409,7 @@
   "carte-femur-5": {
     "title": "Ostéosynthèse ou prothèse, repères du chapitre",
     "file": "figures/col-femoral-reperes.png",
-    "side": "back",
+    "side": "front",
     "alt": "Les indications du chapitre dépendent de l’âge, de l’autonomie, de l’état général et du type de fracture.",
     "label": "Synthèse graphique du texte du Collège. Les repères sont à individualiser.",
     "credit": "Collège, 5e éd., indications, p. 402",
