@@ -17005,18 +17005,14 @@
       {
         "id": "364-067",
         "rank": "B",
-        "front": "Quelles incidences demander si une fracture du condyle latéral du coude reste suspectée chez l’enfant ?",
+        "front": "Quelle est la difficulté diagnostique principale d’une fracture du condyle latéral du coude chez l’enfant ?",
         "back": [
-          "Faire des radiographies du coude de face et de profil. Des incidences obliques peuvent aider si le trait est douteux ou peu déplacé."
+          "Les formes peu ou pas déplacées sont les plus difficiles à diagnostiquer."
         ],
         "sources": [
           {
             "label": "Collège, 5e édition, p. 65",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=65"
-          },
-          {
-            "label": "Royal Children’s Hospital · Imagerie du condyle latéral",
-            "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Lateral_condyle_fracture_of_the_humerus_-_Emergency_Department/"
           }
         ]
       },
@@ -17056,23 +17052,14 @@
       {
         "id": "364-070",
         "rank": "B",
-        "front": "Comment dépister un arrêt de croissance après une fracture de la physe du tibia distal chez l’enfant ?",
+        "front": "Quelle complication de croissance est à redouter après une fracture de la physe du tibia distal chez l’enfant ?",
         "back": [
-          "Programmer un contrôle orthopédique clinique et radiographique après consolidation. Surveiller l’axe de la cheville et rechercher une fermeture prématurée de la physe ou un pont osseux.",
-          "Le Royal Children’s Hospital propose un contrôle radiographique à 6–9 mois. Le calendrier relève de l’équipe qui assure le suivi."
+          "Une épiphysiodèse, c’est-à-dire la formation d’un pont osseux dans la physe, pouvant entraîner un raccourcissement et/ou un défaut d’axe."
         ],
         "sources": [
           {
             "label": "Collège, 5e édition, p. 58",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=58"
-          },
-          {
-            "label": "Collège, 5e édition, p. 68",
-            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68"
-          },
-          {
-            "label": "Royal Children’s Hospital · Surveillance de la physe distale du tibia",
-            "url": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/ankle_outpatients/"
           }
         ]
       }
