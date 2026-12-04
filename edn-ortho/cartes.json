@@ -17044,20 +17044,6 @@
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=68"
           }
         ]
-      },
-      {
-        "id": "364-070",
-        "rank": "B",
-        "front": "Quelle complication de croissance est à redouter après une fracture de la physe du tibia distal chez l’enfant ?",
-        "back": [
-          "Une épiphysiodèse, c’est-à-dire la formation d’un pont osseux dans la physe, pouvant entraîner un raccourcissement et/ou un défaut d’axe."
-        ],
-        "sources": [
-          {
-            "label": "Collège, 5e édition, p. 58",
-            "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=58"
-          }
-        ]
       }
     ]
   },
@@ -17614,20 +17600,14 @@
       {
         "id": "365-38",
         "rank": "A",
-        "front": "Chez un adulte ambulatoire traité sans chirurgie pour un traumatisme du membre inférieur, de quoi dépend la thromboprophylaxie sous immobilisation ?",
+        "front": "Quelle thromboprophylaxie le Collège recommande-t-il pendant une immobilisation par plâtre ou résine ?",
         "back": [
-          "Chez l’adulte ambulatoire avec traumatisme isolé du membre inférieur immobilisé et sans projet opératoire, la SFMU et la SFMV recommandent d’évaluer le risque thromboembolique selon le patient, la lésion et l’immobilisation. La thromboprophylaxie n’est pas systématique et la décision tient aussi compte du risque hémorragique.",
-          "Le Collège présente une anticoagulation préventive systématique sous immobilisation. Dans le contexte adulte précisé ici, les recommandations françaises individualisent la décision. L’essai CASTING a évalué l’abstention pour les adultes à faible risque selon TRiP(cast).",
-          "Cette démarche ne s’extrapole pas à l’enfant ni aux situations périopératoires."
+          "Une anticoagulation préventive à dose adaptée, à débuter le jour de la pose et à poursuivre au moins jusqu’à la fin de la contention. Une phlébite peut survenir malgré une anticoagulation adaptée."
         ],
         "sources": [
           {
-            "label": "Collège, p. 433",
+            "label": "Collège, 5e édition, item 365, p. 433",
             "url": "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/9782340-115637_INT.pdf#page=433"
-          },
-          {
-            "label": "SFMU et SFMV, 2024, R1.1.1 et R1.1.2",
-            "url": "https://www.sfmu.org/upload/consensus/RPP2024_prevention_antithrombotique_urgence.pdf#page=3"
           }
         ]
       },
